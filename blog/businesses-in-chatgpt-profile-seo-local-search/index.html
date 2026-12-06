@@ -245,6 +245,17 @@
   .rel a:hover h3{color:var(--accent)}
   .all{display:inline-block;margin-top:28px;font-weight:600;color:var(--accent)}
 
+  .subscribe{margin:56px 0 0;background:var(--forest);color:#fff;border-radius:16px;padding:30px 32px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;position:relative;overflow:hidden}
+  .subscribe .mono{color:#bcd3cb;display:block;margin-bottom:8px}
+  .subscribe h2{font-size:24px;line-height:1.2;letter-spacing:-.5px;margin:0 0 6px;font-weight:800;color:#fff}
+  .subscribe p{margin:0;color:#d7e5e0;font-size:15.5px;line-height:1.55}
+  .subscribe .acts{display:flex;gap:10px;flex-wrap:wrap}
+  .subscribe a{font-size:15px;font-weight:600;text-decoration:none;border-radius:999px;padding:12px 20px;white-space:nowrap}
+  .subscribe a.sub{background:#fff;color:var(--forest)}
+  .subscribe a.sub:hover{background:#fdeeea;color:var(--accent)}
+  .subscribe a.rss{border:1px solid rgba(255,255,255,.35);color:#fff}
+  .subscribe a.rss:hover{border-color:#fff}
+  @media(max-width:760px){.subscribe{grid-template-columns:1fr}}
   footer{margin-top:80px;border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   footer a{text-decoration:none}footer a:hover{color:var(--ink)}
@@ -504,6 +515,18 @@
 <li><a href="https://97thfloor.com/?p=6796" target="_blank" rel="noopener">Is the Yelp x ChatGPT deal a local SEO reset? | 97th Floor</a></li>
 </ul>
         </div>
+
+        <section class="subscribe" aria-labelledby="sub-title">
+          <div>
+            <span class="mono">Get new articles first</span>
+            <h2 id="sub-title">Subscribe to Tech Trends &amp; Tips</h2>
+            <p>One practical note on SEO, AEO and AI search every week. Join 7,000+ subscribers on LinkedIn and get notified when a new article goes live.</p>
+          </div>
+          <div class="acts">
+            <a class="sub" href="https://www.linkedin.com/newsletters/tech-trends-tips-7114568605966499840/" target="_blank" rel="noopener">Subscribe on LinkedIn ↗</a>
+            <a class="rss" href="/blog/feed.xml">RSS feed</a>
+          </div>
+        </section>
 
         <p class="origin">This article first appeared in my LinkedIn newsletter. <a href="https://www.linkedin.com/pulse/chatgpt-just-gave-businesses-profile-heres-what-means-premaswini-l6juf/" target="_blank" rel="noopener">Join the discussion on LinkedIn ↗</a></p>
 
