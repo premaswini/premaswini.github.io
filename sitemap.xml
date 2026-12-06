@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://premaswini.github.io/</loc>
     <lastmod>2026-11-11</lastmod>
@@ -7,5 +8,48 @@
   <url>
     <loc>https://premaswini.github.io/blog/</loc>
     <lastmod>2026-12-06</lastmod>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/seo-ai-search-knowledge-hub-k-premaswini.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/ai-marketing-2027-6-tools-7-predictions-every.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/chatgpt-gave-businesses-profile-really-means-seo-local.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/adding-schema-didnt-boost-ai-citations-ahrefs-found.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/google-ai-mode-passed-1-billion-users-changes.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/chatgpt-now-sells-products-ecommerce-brands-should-do.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/recommended-llms-txt-crawler-logs-changed-my-mind.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/13-184-ai-citations-reveal-where-chatgpt-perplexity.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/googles-june-2026-spam-update-changed-check-touching.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/seo-aeo-or-geo-which-one-brings-revenue.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/seo-aeo-geo-optimize-website-google-chatgpt-perplexity.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/7-ai-marketing-tools-worth-paying-2026-when.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/track-ai-traffic-ga4-search-console-reporting-wrong.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/flodesk-studio-worth-tested-ai-email-designer-small.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/rankings-dashboard-cant-see-half-traffic-anymore.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/new-search-economy-ai-citations-matter-more-than.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/search-changing-faster-than-most-businesses-can-adapt.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/glossary-pages-are-becoming-more-valuable-as-ai.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/claude-101-complete-walkthrough-anthropics-ai-assistant-every.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/seo-vs-aeo-vs-geo-vs-aio-founders.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/90-day-ai-rollout-plan-small-businesses-can.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/seo-2026-complete-research-playbook-modern-search-visibility.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/google-search-console-ai-powered-configuration-complete-guide.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/beyond-chatgpt-5-seo-tactics-actually-ranked-my.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/page-not-indexed-google-fix-step-by-step.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/most-ai-seo-advice-will-age-badly-smart.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/ai-search-killing-website-traffic-smart-marketers-are.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/ai-search-rewriting-rules-semrushs-new-study-reveals.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/create-seo-content-grows-ecommerce-business-ai-search.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/chatgpt-upi-india-opens-door-conversational-commerce.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/reddit-vs-google-seo-shift-cant-ignore.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/rank-clients-brand-ai-search-first-world.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/does-law-firm-seo-company-do.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/8-proven-seo-strategies-local-healthcare-practices-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/want-hospital-rank-google.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/quick-wins-local-seo-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/zero-click-searches-still-win-traffic-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/say-goodbye-outdated-link-building-works-now.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/unlocking-seo-success-brand-search-strategy-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/entity-seo-easy-way-rank-higher.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/content-marketing-ultimate-sales-driver.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/boost-business-power-seo-small-businesses.webp</image:loc></image:image>
+    <image:image><image:loc>https://premaswini.github.io/blog/images/addressing-fake-leads-lead-form-campaigns-comprehensive-guide.webp</image:loc></image:image>
   </url>
 </urlset>

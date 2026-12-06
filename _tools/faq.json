@@ -1,0 +1,32 @@
+[
+  {
+    "q": "What is the difference between SEO, AEO and GEO?",
+    "a": "SEO (search engine optimization) helps your pages rank in Google's results. AEO (answer engine optimization) shapes your content so it can be lifted as a direct answer in featured snippets, voice search and AI Overviews. GEO (generative engine optimization) works to get your brand cited and recommended inside AI tools like ChatGPT, Perplexity and Gemini. They build on each other: without solid SEO, AEO and GEO rarely work.",
+    "link": "https://www.linkedin.com/pulse/seo-vs-aeo-geo-aio-founders-5-minute-decoder-kamatham-premaswini-uu1dc/",
+    "label": "Read the founder's 5-minute decoder"
+  },
+  {
+    "q": "How do you get cited by ChatGPT, Perplexity and Gemini?",
+    "a": "Start by finding which sources each AI engine already trusts for your topic, then earn a presence there: clear, factual pages on your own site, consistent brand mentions on trusted third-party sites and communities, and content that answers specific questions in plain language. Citations follow authority and clarity more than any single technical trick.",
+    "link": "https://www.linkedin.com/pulse/13184-ai-citations-reveal-where-chatgpt-perplexity-get-premaswini-cmnyf/",
+    "label": "See what 13,184 AI citations reveal"
+  },
+  {
+    "q": "Does schema markup improve AI citations?",
+    "a": "Schema still helps search engines understand your pages and qualify for rich results, but testing in 2026 did not show that adding schema alone increases AI citations. Treat it as hygiene, and put most of your effort into content quality, topical depth and brand authority.",
+    "link": "https://www.linkedin.com/pulse/adding-schema-didnt-boost-ai-citations-heres-what-found-premaswini-aqevf/",
+    "label": "Read what the Ahrefs study found"
+  },
+  {
+    "q": "Should a website add an llms.txt file?",
+    "a": "It is low effort and does no harm, but don't expect it to drive AI visibility on its own. Check your server logs before investing time: if AI crawlers are not requesting the file, your effort is better spent on crawlable, well-structured pages.",
+    "link": "https://www.linkedin.com/pulse/i-recommended-llmstxt-crawler-logs-changed-my-mind-premaswini-oxddf/",
+    "label": "Read what the crawler logs showed"
+  },
+  {
+    "q": "How can you track traffic from AI search in GA4?",
+    "a": "Build a custom channel or segment in GA4 that groups referrals from AI assistants such as chatgpt.com, perplexity.ai and gemini.google.com, then pair it with Search Console, Bing Webmaster Tools and server logs to see crawls, citations and conversions together. Report it as its own channel so it isn't hidden inside referral or direct traffic.",
+    "link": "https://www.linkedin.com/pulse/how-track-ai-traffic-ga4-search-console-without-wrong-premaswini-czukf/",
+    "label": "Get the full AI traffic tracking setup"
+  }
+]
