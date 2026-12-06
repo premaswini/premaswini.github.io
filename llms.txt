@@ -13,6 +13,9 @@
 ## Industries
 Healthcare, legal, education, SaaS, cybersecurity, renewable energy, wellness, home services, ecommerce
 
+## Knowledge Hub
+- SEO & AI Search Knowledge Hub: https://premaswini.github.io/blog/ : searchable library of 42 articles by K. Premaswini on AI search, GEO, AEO, SEO, local SEO, content and analytics
+
 ## Links
 - Portfolio: https://premaswini.github.io/
 - LinkedIn: https://www.linkedin.com/in/k-premaswini

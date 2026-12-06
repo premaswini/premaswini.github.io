@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO &amp; AI Search Knowledge Hub by K. Premaswini</title>
+<meta name="description" content="Search every article by K. Premaswini, Senior SEO and AI Search Strategist from India, on SEO, AEO, GEO, AI search, content strategy and digital growth.">
+<link rel="canonical" href="https://premaswini.github.io/blog/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEO &amp; AI Search Knowledge Hub by K. Premaswini">
+<meta property="og:description" content="Practical articles on SEO, AEO, GEO and AI search, written by K. Premaswini.">
+<meta property="og:url" content="https://premaswini.github.io/blog/">
+<meta property="og:image" content="https://premaswini.github.io/blog/images/seo-ai-search-knowledge-hub-k-premaswini.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="SEO and AI Search Knowledge Hub by K. Premaswini">
+<meta name="twitter:image" content="https://premaswini.github.io/blog/images/seo-ai-search-knowledge-hub-k-premaswini.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://premaswini.github.io/#person",
+      "name": "Kamatham Premaswini",
+      "alternateName": "K. Premaswini",
+      "jobTitle": "Senior SEO & AI Search Strategist",
+      "image": "https://premaswini.github.io/premaswini-photo.jpg",
+      "url": "https://premaswini.github.io/",
+      "sameAs": ["https://linkedin.com/in/k-premaswini"],
+      "knowsAbout": ["Search Engine Optimization", "Answer Engine Optimization", "Generative Engine Optimization", "AI Search", "Content Strategy", "Technical SEO"]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://premaswini.github.io/blog/#hub",
+      "name": "SEO & AI Search Knowledge Hub by K. Premaswini",
+      "url": "https://premaswini.github.io/blog/",
+      "author": {"@id": "https://premaswini.github.io/#person"},
+      "about": ["SEO", "AEO", "GEO", "AI Search"],
+      "mainEntity": {"@id": "https://premaswini.github.io/blog/#articles"},
+      "primaryImageOfPage": {"@type": "ImageObject", "url": "https://premaswini.github.io/blog/images/seo-ai-search-knowledge-hub-k-premaswini.webp", "width": 1200, "height": 675}
+    },
+    {"@type": "ItemList", "@id": "https://premaswini.github.io/blog/#articles", "itemListElement": []}
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#ffffff; --bg-2:#f7f7f5; --ink:#111111; --ink-2:#2b2b2b; --muted:#6e6e6e; --line:#ebebeb;
+    --accent:#c2452f; --accent-soft:#fdeeea; --forest:#123f36; --forest-soft:#e9f1ee;
+    --sans:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:1.6px;text-transform:uppercase}
+  .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:99}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* Header */
+  header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand img,.brand .ph{width:50px;height:50px;border-radius:10px;object-fit:cover;background:var(--bg-2);filter:grayscale(1);transition:filter .3s}
+  .brand:hover img{filter:none}
+  .brand b{display:block;font-size:20px;font-weight:700;letter-spacing:-.3px;line-height:1.1}
+  .brand .mono{color:var(--muted);font-size:10.5px;letter-spacing:2px}
+  nav.top{display:flex;gap:6px}
+  nav.top a{font-size:15px;font-weight:500;color:var(--ink-2);padding:9px 16px;border-radius:999px;transition:background .2s}
+  nav.top a:hover{background:var(--bg-2)}
+  nav.top a[aria-current]{background:var(--accent-soft);color:var(--accent)}
+  @media(max-width:820px){nav.top a:not([aria-current]):not(.keep){display:none}}
+
+  /* Layout */
+  .layout{display:grid;grid-template-columns:300px 1fr;gap:0;min-height:calc(100vh - 84px)}
+  .side{border-right:1px solid var(--line);padding:40px 40px 40px 0}
+  .side-inner{position:sticky;top:124px}
+  .back{display:inline-flex;align-items:center;gap:10px;color:var(--muted);margin-bottom:30px}
+  .back .c{width:28px;height:28px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:13px;transition:border-color .2s}
+  .back:hover{color:var(--ink)}.back:hover .c{border-color:var(--ink)}
+  .portrait{width:100%;aspect-ratio:4/5;border-radius:12px;object-fit:cover;background:var(--bg-2);display:block;filter:grayscale(1);transition:filter .4s}
+  .portrait:hover{filter:none}
+  .side h2{font-size:19px;font-weight:700;margin:20px 0 2px;letter-spacing:-.2px}
+  .side .role{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:0 0 22px}
+  .facts{list-style:none;padding:0;margin:0 0 24px;border-top:1px solid var(--line)}
+  .facts li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .facts li span{color:var(--muted)}
+  .facts li b{font-weight:600}
+  .side .btn{display:block;text-align:center;background:var(--ink);color:#fff;padding:13px;border-radius:999px;font-weight:600;font-size:15px;margin-bottom:10px;transition:background .2s}
+  .side .btn:hover{background:var(--accent)}
+  .side .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .side .btn.ghost:hover{border-color:var(--ink);background:transparent}
+
+  .content{padding:40px 0 80px 56px;min-width:0}
+  .kicker{color:var(--accent);margin:0 0 18px}
+  h1{font-size:clamp(40px,5.6vw,72px);line-height:1;font-weight:800;letter-spacing:-2.5px;margin:0 0 22px}
+  h1 span{color:#b8b8b8}
+  .lede{font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--ink-2);max-width:720px;margin:0 0 36px;letter-spacing:-.2px}
+
+  /* Search */
+  .search{position:relative;max-width:760px}
+  .search input{width:100%;font:inherit;font-size:17px;padding:17px 70px 17px 52px;border-radius:14px;border:1px solid var(--line);background:var(--bg-2);color:var(--ink);outline:none;transition:all .2s}
+  .search input:focus{background:#fff;border-color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+  .search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--muted)}
+  .search kbd{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 8px;background:#fff}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+  .chip{font:inherit;font-size:14px;font-weight:500;border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:7px 14px;border-radius:999px;cursor:pointer;transition:all .15s}
+  .chip:hover{border-color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip .n{font-family:var(--mono);font-size:11px;opacity:.55;margin-left:6px}
+
+  /* Featured (episode-style) */
+  .feature{margin:56px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:box-shadow .25s}
+  .feature:hover{box-shadow:0 24px 60px rgba(0,0,0,.08)}
+  .feature .art{background:var(--forest);color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;position:relative;overflow:hidden}
+  .feature .art:after{content:"";position:absolute;right:-90px;bottom:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#e2875f,#c2452f 55%,transparent 70%);opacity:.9}
+  .feature{grid-template-columns:1fr}
+  .feature .art{padding:0;min-height:0;display:block;aspect-ratio:16/9}
+  .feature .art:after{display:none}
+  .feature .art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+  .feature:hover .art img{transform:scale(1.03)}
+  .feature .latest{position:absolute;right:16px;bottom:16px;background:#fff;color:var(--ink);padding:5px 11px;border-radius:999px;font-size:11px}
+  .thumb{width:168px;aspect-ratio:16/9;height:auto;border-radius:10px;object-fit:cover;display:block;background:var(--bg-2);transition:transform .3s}
+  .row:hover .thumb{transform:scale(1.03)}
+  .feature .body{padding:32px;display:flex;flex-direction:column}
+  .feature .body .mono{color:var(--accent);margin-bottom:12px}
+  .feature h2{font-size:30px;line-height:1.12;font-weight:800;letter-spacing:-1px;margin:0 0 14px}
+  .feature p{color:var(--muted);margin:0 0 24px}
+  .feature .go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px}
+  .play{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background .2s,transform .2s}
+  .feature:hover .play,.row:hover .play{background:var(--accent);transform:translateX(3px)}
+
+  /* List (episode rows) */
+  .list-head{display:flex;justify-content:space-between;align-items:baseline;margin:64px 0 6px;padding-bottom:14px;border-bottom:1px solid var(--ink)}
+  .list-head h2{font-size:24px;font-weight:800;letter-spacing:-.6px;margin:0}
+  .list-head .mono{color:var(--muted)}
+  .row{display:grid;grid-template-columns:64px 168px 1fr auto;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .25s}
+  .row:hover{padding-left:10px}
+  .row .num{font-family:var(--mono);font-size:13px;color:var(--muted)}
+  .row .num b{display:block;font-family:var(--sans);font-size:30px;font-weight:800;color:var(--ink);letter-spacing:-1px;line-height:1}
+  .row h3{font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.4px;margin:0 0 6px}
+  .row p{margin:0 0 10px;color:var(--muted);font-size:15.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .row .meta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .row .meta .mono{font-size:11px;color:var(--muted)}
+  .tag{font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--bg-2);color:var(--ink-2)}
+  .tag.seo{background:var(--forest-soft);color:var(--forest)}
+  .tag.ai{background:#e9eefc;color:#1f3f9e}
+  .tag.content{background:var(--accent-soft);color:var(--accent)}
+  .tag.local{background:#f6efdc;color:#7a5a14}
+  .tag.analytics{background:#e3f2f1;color:#1d6b6b}
+  .tag.tools{background:#f1e9f8;color:#5a2d86}
+  .more{display:block;margin:28px auto 0;font:inherit;font-weight:600;font-size:15px;padding:13px 26px;border-radius:999px;border:1px solid var(--ink);background:#fff;cursor:pointer;transition:all .2s}
+  .more:hover{background:var(--ink);color:#fff}
+  .row .play{width:38px;height:38px}
+  mark{background:#ffe7a8;color:inherit;border-radius:3px;padding:0 2px}
+  .empty{display:none;padding:56px 0;text-align:center;color:var(--muted)}
+  .empty h3{color:var(--ink);font-size:22px;margin:0 0 6px}
+  .empty a{color:var(--accent);font-weight:600}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a:hover{color:var(--ink)}
+
+  @media(max-width:980px){
+    .layout{grid-template-columns:1fr}
+    .side{border-right:0;border-bottom:1px solid var(--line);padding:28px 0}
+    .side-inner{position:static;display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start}
+    .side .back{grid-column:1/-1;margin-bottom:0}
+    .portrait{aspect-ratio:auto;height:150px}
+    .side h2{margin-top:0}
+    .content{padding:36px 0 64px}
+    .feature{grid-template-columns:1fr}
+    .feature .art{min-height:180px}
+  }
+  @media(max-width:600px){
+    .wrap{padding:0 20px}
+    .side-inner{grid-template-columns:88px 1fr}
+    .portrait{height:110px}
+    .facts,.side .btn.ghost{display:none}
+    .row{grid-template-columns:1fr;gap:12px}
+    .row .num{display:none}
+    .thumb{width:100%}
+    .row .num b{font-size:22px}
+    .row .play{display:none}
+    .search kbd{display:none}.search input{padding-right:18px;font-size:16px}
+    .brand .mono{display:none}
+    h1{letter-spacing:-1.5px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#library">Skip to articles</a>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="https://premaswini.github.io/premaswini-photo.jpg" alt="" width="50" height="50">
+      <span><b>K. Premaswini</b><span class="mono">SEO · AEO · GEO Notes</span></span>
+    </a>
+    <nav class="top" aria-label="Main">
+      <a href="/">Portfolio</a>
+      <a href="/#work">Case Studies</a>
+      <a href="/blog/" aria-current="page">Knowledge Hub</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="layout">
+    <aside class="side" aria-label="About the author">
+      <div class="side-inner">
+        <a class="back mono" href="/"><span class="c">←</span>Back to portfolio</a>
+        <img class="portrait" src="https://premaswini.github.io/premaswini-photo.jpg" alt="Kamatham Premaswini, Senior SEO and AI Search Strategist" width="300" height="375">
+        <div>
+          <h2>Kamatham Premaswini</h2>
+          <p class="role">Senior SEO &amp; AI Search Strategist</p>
+          <ul class="facts">
+            <li><span>Experience</span><b>6+ years</b></li>
+            <li><span>Focus</span><b>SEO · AEO · GEO</b></li>
+            <li><span>Based in</span><b>Hyderabad, India</b></li>
+            <li><span>Articles</span><b id="stat-total">0</b></li>
+          </ul>
+          <a class="btn" href="/#contact">Work with me</a>
+          <a class="btn ghost" href="https://linkedin.com/in/k-premaswini" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content" id="main">
+      <p class="kicker mono">Knowledge Hub</p>
+      <h1>SEO &amp; AI Search<br><span>Knowledge Hub.</span></h1>
+      <p class="lede">Notes, guides and search updates from six years of ranking websites for international clients. Search the library or start with the latest piece.</p>
+
+      <div class="search" role="search">
+        <label for="q" class="sr">Search articles</label>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search AI citations, GEO, schema, local SEO, GA4…" autocomplete="off">
+        <kbd>/</kbd>
+      </div>
+      <div class="chips" id="filters" role="group" aria-label="Filter by topic"></div>
+
+      <div id="feature-slot"></div>
+
+      <section id="library" aria-labelledby="lib-title">
+        <div class="list-head"><h2 id="lib-title">All articles</h2><span class="mono" id="lib-count"></span></div>
+        <div id="results"></div>
+        <button class="more" id="more" type="button">Show all articles</button>
+        <div class="empty" id="empty">
+          <h3>No article on that yet</h3>
+          <p>Ask me about it on <a href="https://linkedin.com/in/k-premaswini" target="_blank" rel="noopener">LinkedIn</a>, and it might become the next one.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Kamatham Premaswini · SEO &amp; AI Search Knowledge Hub</span>
+    <span><a href="/">Portfolio</a> · <a href="https://linkedin.com/in/k-premaswini" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   ARTICLE LIST — to add a new article, copy one block below,
+   paste it at the TOP of the list, and change the details.
+   The newest article (top of the list) becomes the big
+   "Latest" feature automatically and gets the highest number.
+   topic: "AI Search" | "SEO" | "Local SEO" | "Content" | "Analytics" | "AI Tools" | "Business & Growth"
+   source: "linkedin" (opens LinkedIn) or "site" (full article on your site)
+   image: cover in /blog/images (1200x675 WebP, keyword-rich file name)
+   alt: describe the image in plain words
+   ============================================================ */
+const ARTICLES = [
+  {
+    title: "AI Marketing in 2027: 6 Tools and 7 Predictions for Every Business",
+    url: "https://www.linkedin.com/pulse/ai-marketing-2027-6-tools-7-predictions-every-kamatham-premaswini-bbq1f/",
+    summary: "A follow-up to my 2025 piece on small businesses and AI: the six tools worth knowing and seven predictions for how marketing changes in 2027.",
+    topic: "AI Tools", tags: ["ai marketing","predictions","2027","small business","marketing tools"],
+    read: 17, source: "linkedin",
+    image: "images/ai-marketing-2027-6-tools-7-predictions-every.webp",
+    alt: "Cover image for “AI Marketing in 2027: 6 Tools and 7 Predictions for Every Business” by K. Premaswini"
+  },
+  {
+    title: "ChatGPT Just Gave Businesses a Profile. Here's What It Really Means for SEO, Local Search and AI Discovery",
+    url: "https://www.linkedin.com/pulse/chatgpt-just-gave-businesses-profile-heres-what-means-premaswini-l6juf/",
+    summary: "OpenAI changed how customers find businesses inside ChatGPT in November 2026. What business profiles mean for local search, SEO and AI discovery.",
+    topic: "AI Search", tags: ["chatgpt","business profile","local seo","ai discovery","geo"],
+    read: 11, source: "linkedin",
+    image: "images/chatgpt-gave-businesses-profile-really-means-seo-local.webp",
+    alt: "Cover image for “ChatGPT Just Gave Businesses a Profile. Here's What It Really Means for SEO, Local Search and AI Discovery” by K. Premaswini"
+  },
+  {
+    title: "Adding Schema Didn't Boost AI Citations. Here's What Ahrefs Found, and What to Do Instead",
+    url: "https://www.linkedin.com/pulse/adding-schema-didnt-boost-ai-citations-heres-what-found-premaswini-aqevf/",
+    summary: "Schema markup tops almost every AEO checklist. Ahrefs tested it in May 2026, and the results change what you should prioritise for AI citations.",
+    topic: "AI Search", tags: ["schema","structured data","ai citations","aeo","ahrefs study"],
+    read: 3, source: "linkedin",
+    image: "images/adding-schema-didnt-boost-ai-citations-ahrefs-found.webp",
+    alt: "Cover image for “Adding Schema Didn't Boost AI Citations. Here's What Ahrefs Found, and What to Do Instead” by K. Premaswini"
+  },
+  {
+    title: "Google AI Mode Just Passed 1 Billion Users. Here's What Changes for SEO",
+    url: "https://www.linkedin.com/pulse/google-ai-mode-just-passed-1-billion-users-heres-what-premaswini-xfmkf/",
+    summary: "AI Mode passed a billion monthly users and AI Overviews reached 2.5 billion. What Google's I/O numbers mean for your SEO plan.",
+    topic: "AI Search", tags: ["google ai mode","ai overviews","google io","seo"],
+    read: 3, source: "linkedin",
+    image: "images/google-ai-mode-passed-1-billion-users-changes.webp",
+    alt: "Cover image for “Google AI Mode Just Passed 1 Billion Users. Here's What Changes for SEO” by K. Premaswini"
+  },
+  {
+    title: "ChatGPT Now Sells Products. What Ecommerce Brands Should Do Before Black Friday",
+    url: "https://www.linkedin.com/pulse/chatgpt-now-sells-products-what-ecommerce-brands-do-black-premaswini-ebdvf/",
+    summary: "ChatGPT can now complete a purchase inside the chat. The steps ecommerce brands should take so their products show up there.",
+    topic: "AI Search", tags: ["chatgpt shopping","ecommerce","agentic commerce","black friday","product feeds"],
+    read: 3, source: "linkedin",
+    image: "images/chatgpt-now-sells-products-ecommerce-brands-should-do.webp",
+    alt: "Cover image for “ChatGPT Now Sells Products. What Ecommerce Brands Should Do Before Black Friday” by K. Premaswini"
+  },
+  {
+    title: "I Recommended llms.txt. The Crawler Logs Changed My Mind",
+    url: "https://www.linkedin.com/pulse/i-recommended-llmstxt-crawler-logs-changed-my-mind-premaswini-oxddf/",
+    summary: "I put llms.txt in my 30-day GEO playbook and suggested it to clients. Then I checked what AI crawlers actually requested.",
+    topic: "AI Search", tags: ["llms.txt","crawler logs","ai crawlers","geo","technical seo"],
+    read: 3, source: "linkedin",
+    image: "images/recommended-llms-txt-crawler-logs-changed-my-mind.webp",
+    alt: "Cover image for “I Recommended llms.txt. The Crawler Logs Changed My Mind” by K. Premaswini"
+  },
+  {
+    title: "13,184 AI Citations Reveal Where ChatGPT, Perplexity and Gemini Get Their Answers",
+    url: "https://www.linkedin.com/pulse/13184-ai-citations-reveal-where-chatgpt-perplexity-get-premaswini-cmnyf/",
+    summary: "Before ChatGPT can recommend your brand, you need to know where it looks. A study of 13,184 AI citations shows the sources each engine trusts.",
+    topic: "AI Search", tags: ["ai citations","chatgpt","perplexity","gemini","sources","geo"],
+    read: 3, source: "linkedin",
+    image: "images/13-184-ai-citations-reveal-where-chatgpt-perplexity.webp",
+    alt: "Cover image for “13,184 AI Citations Reveal Where ChatGPT, Perplexity and Gemini Get Their Answers” by K. Premaswini"
+  },
+  {
+    title: "Google's June 2026 Spam Update: What Changed and What I'd Check Before Touching Anything",
+    url: "https://www.linkedin.com/pulse/googles-june-2026-spam-update-what-changed-id-check-premaswini-meb9c/",
+    summary: "If your traffic moved after the June 2026 spam update, don't change anything yet. What the update targets and the checks I'd run first.",
+    topic: "SEO", tags: ["google update","spam update","algorithm","traffic drop","recovery"],
+    read: 6, source: "linkedin",
+    image: "images/googles-june-2026-spam-update-changed-check-touching.webp",
+    alt: "Cover image for “Google's June 2026 Spam Update: What Changed and What I'd Check Before Touching Anything” by K. Premaswini"
+  },
+  {
+    title: "SEO, AEO or GEO: Which One Brings Revenue in 90 Days? (2026 Data)",
+    url: "https://www.linkedin.com/pulse/seo-aeo-geo-which-one-brings-revenue-90-days-2026-data-premaswini-4qe8f/",
+    summary: "Founders keep asking whether to move SEO budget to GEO. If you need revenue this quarter, here is what the 2026 data says to do.",
+    topic: "AI Search", tags: ["seo","aeo","geo","revenue","budget","founders"],
+    read: 5, source: "linkedin",
+    image: "images/seo-aeo-or-geo-which-one-brings-revenue.webp",
+    alt: "Cover image for “SEO, AEO or GEO: Which One Brings Revenue in 90 Days? (2026 Data)” by K. Premaswini"
+  },
+  {
+    title: "SEO, AEO, and GEO: How to Optimize Your Website So Google, ChatGPT, and Perplexity All Find You",
+    url: "https://www.linkedin.com/pulse/seo-aeo-geo-how-optimize-your-website-so-google-all-find-premaswini-wyvff/",
+    summary: "Many customers now skip the results page entirely. How to optimise one website so Google, ChatGPT and Perplexity all find and cite it.",
+    topic: "AI Search", tags: ["seo","aeo","geo","chatgpt","perplexity","website optimization"],
+    read: 8, source: "linkedin",
+    image: "images/seo-aeo-geo-optimize-website-google-chatgpt-perplexity.webp",
+    alt: "Cover image for “SEO, AEO, and GEO: How to Optimize Your Website So Google, ChatGPT, and Perplexity All Find You” by K. Premaswini"
+  },
+  {
+    title: "7 AI Marketing Tools Worth Paying For in 2026 (And When to Skip Them)",
+    url: "https://www.linkedin.com/pulse/7-ai-marketing-tools-worth-paying-2026-when-skip-them-premaswini-h4rwf/",
+    summary: "With more than 14,000 marketing tools out there, these are the seven AI tools that earn their price, and when you are better off without them.",
+    topic: "AI Tools", tags: ["ai tools","martech","marketing tools","reviews","2026"],
+    read: 10, source: "linkedin",
+    image: "images/7-ai-marketing-tools-worth-paying-2026-when.webp",
+    alt: "Cover image for “7 AI Marketing Tools Worth Paying For in 2026 (And When to Skip Them)” by K. Premaswini"
+  },
+  {
+    title: "How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)",
+    url: "https://www.linkedin.com/pulse/how-track-ai-traffic-ga4-search-console-without-wrong-premaswini-czukf/",
+    summary: "A free stack of GA4, Search Console, Bing and server logs to measure AI crawls, citations, clicks and conversions accurately.",
+    topic: "Analytics", tags: ["ga4","search console","ai traffic","server logs","measurement","reporting"],
+    read: 11, source: "linkedin",
+    image: "images/track-ai-traffic-ga4-search-console-reporting-wrong.webp",
+    alt: "Cover image for “How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)” by K. Premaswini"
+  },
+  {
+    title: "Is Flodesk Studio Worth It? I Tested Its AI Email Designer for Small Businesses",
+    url: "https://www.linkedin.com/pulse/flodesk-studio-worth-i-tested-its-ai-email-designer-small-premaswini-b4jec/",
+    summary: "Small businesses know email works but struggle to send it consistently. My hands-on test of Flodesk Studio's AI email designer.",
+    topic: "AI Tools", tags: ["flodesk","email marketing","ai email","tool review","small business"],
+    read: 14, source: "linkedin",
+    image: "images/flodesk-studio-worth-tested-ai-email-designer-small.webp",
+    alt: "Cover image for “Is Flodesk Studio Worth It? I Tested Its AI Email Designer for Small Businesses” by K. Premaswini"
+  },
+  {
+    title: "Your Rankings Dashboard Can't See Half Your Traffic Anymore",
+    url: "https://www.linkedin.com/pulse/your-rankings-dashboard-cant-see-half-traffic-anymore-premaswini-yvgkf/",
+    summary: "Google says the fundamentals still win, while new research keeps showing what rank trackers miss. Two weeks of AI and SEO news, decoded.",
+    topic: "Analytics", tags: ["rank tracking","ai traffic","reporting","seo news"],
+    read: 5, source: "linkedin",
+    image: "images/rankings-dashboard-cant-see-half-traffic-anymore.webp",
+    alt: "Cover image for “Your Rankings Dashboard Can't See Half Your Traffic Anymore” by K. Premaswini"
+  },
+  {
+    title: "The New Search Economy: Why AI Citations Matter More Than Rankings",
+    url: "https://www.linkedin.com/pulse/new-search-economy-why-ai-citations-matter-more-than-premaswini-xgnzf/",
+    summary: "For twenty years the rule was rank first, win the traffic. Why being cited in AI answers now matters more than position one.",
+    topic: "AI Search", tags: ["ai citations","rankings","geo","search economy","brand visibility"],
+    read: 9, source: "linkedin",
+    image: "images/new-search-economy-ai-citations-matter-more-than.webp",
+    alt: "Cover image for “The New Search Economy: Why AI Citations Matter More Than Rankings” by K. Premaswini"
+  },
+  {
+    title: "Search Is Changing Faster Than Most Businesses Can Adapt (Issue #1)",
+    url: "https://www.linkedin.com/pulse/search-changing-faster-than-most-businesses-can-adapt-premaswini-2jfwf/",
+    summary: "The first issue of my newsletter: why AI search is moving faster than most businesses, and what to watch each week to stay visible.",
+    topic: "AI Search", tags: ["newsletter","ai search","future of seo","visibility"],
+    read: 7, source: "linkedin",
+    image: "images/search-changing-faster-than-most-businesses-can-adapt.webp",
+    alt: "Cover image for “Search Is Changing Faster Than Most Businesses Can Adapt (Issue #1)” by K. Premaswini"
+  },
+  {
+    title: "Why Glossary Pages Are Becoming More Valuable As AI Search Reduces Organic Clicks",
+    url: "https://www.linkedin.com/pulse/why-glossary-pages-becoming-more-valuable-ai-search-premaswini-31tyf/",
+    summary: "Glossary pages used to be justified by traffic. In B2B SaaS, AI search is turning them into citation assets instead.",
+    topic: "Content", tags: ["glossary pages","b2b saas","content strategy","ai citations","zero click"],
+    read: 9, source: "linkedin",
+    image: "images/glossary-pages-are-becoming-more-valuable-as-ai.webp",
+    alt: "Cover image for “Why Glossary Pages Are Becoming More Valuable As AI Search Reduces Organic Clicks” by K. Premaswini"
+  },
+  {
+    title: "Claude 101: A Complete Walkthrough of Anthropic's AI Assistant (Every Feature, Explained)",
+    url: "https://www.linkedin.com/pulse/claude-101-complete-walkthrough-anthropics-ai-every-premaswini-xreoc/",
+    summary: "Everything I learned from Anthropic's Claude 101 course, topic by topic, so you can decide where AI fits in your workday.",
+    topic: "AI Tools", tags: ["claude","anthropic","ai assistant","productivity","tutorial"],
+    read: 12, source: "linkedin",
+    image: "images/claude-101-complete-walkthrough-anthropics-ai-assistant-every.webp",
+    alt: "Cover image for “Claude 101: A Complete Walkthrough of Anthropic's AI Assistant (Every Feature, Explained)” by K. Premaswini"
+  },
+  {
+    title: "SEO vs AEO vs GEO vs AIO: A Founder's 5-Minute Decoder",
+    url: "https://www.linkedin.com/pulse/seo-vs-aeo-geo-aio-founders-5-minute-decoder-kamatham-premaswini-uu1dc/",
+    summary: "Traffic is down but rankings look fine. A jargon-free explanation of SEO, AEO, GEO and AIO, and the decisions to make this quarter.",
+    topic: "AI Search", tags: ["seo","aeo","geo","aio","founders","definitions"],
+    read: 5, source: "linkedin",
+    image: "images/seo-vs-aeo-vs-geo-vs-aio-founders.webp",
+    alt: "Cover image for “SEO vs AEO vs GEO vs AIO: A Founder's 5-Minute Decoder” by K. Premaswini"
+  },
+  {
+    title: "The 90-Day AI Rollout Plan: How Small Businesses Can Go From Zero to Automated in 2026",
+    url: "https://www.linkedin.com/pulse/90-day-ai-rollout-plan-how-small-businesses-can-go-from-premaswini-brnuc/",
+    summary: "Small business owners know competitors use AI but don't know where to start. A 90-day plan from zero to automated.",
+    topic: "Business & Growth", tags: ["ai adoption","automation","small business","90 day plan"],
+    read: 8, source: "linkedin",
+    image: "images/90-day-ai-rollout-plan-small-businesses-can.webp",
+    alt: "Cover image for “The 90-Day AI Rollout Plan: How Small Businesses Can Go From Zero to Automated in 2026” by K. Premaswini"
+  },
+  {
+    title: "SEO in 2026: Complete Research Playbook for Modern Search Visibility",
+    url: "https://www.linkedin.com/pulse/seo-2026-complete-research-playbook-modern-search-kamatham-premaswini-stxgc/",
+    summary: "A practical research playbook for SEO in 2026, focused only on what moves visibility today.",
+    topic: "SEO", tags: ["seo research","playbook","2026","keyword research","visibility"],
+    read: 7, source: "linkedin",
+    image: "images/seo-2026-complete-research-playbook-modern-search-visibility.webp",
+    alt: "Cover image for “SEO in 2026: Complete Research Playbook for Modern Search Visibility” by K. Premaswini"
+  },
+  {
+    title: "Google Search Console AI-Powered Configuration: Complete Guide for SEOs (February 2026)",
+    url: "https://www.linkedin.com/pulse/google-search-console-ai-powered-configuration-guide-seos-premaswini-3wv0c/",
+    summary: "What Search Console's AI-powered configuration in the Performance report does, and how SEOs should use it.",
+    topic: "Analytics", tags: ["search console","gsc","ai configuration","performance report"],
+    read: 10, source: "linkedin",
+    image: "images/google-search-console-ai-powered-configuration-complete-guide.webp",
+    alt: "Cover image for “Google Search Console AI-Powered Configuration: Complete Guide for SEOs (February 2026)” by K. Premaswini"
+  },
+  {
+    title: "Beyond ChatGPT: 5 SEO Tactics That Actually Ranked My Content in 2026",
+    url: "https://www.linkedin.com/pulse/beyond-chatgpt-5-seo-tactics-actually-ranked-my-2026-premaswini-xz9kc/",
+    summary: "ChatGPT content at scale failed my tests. The 70/30 Authority Content Model and four other tactics that ranked instead.",
+    topic: "Content", tags: ["ai content","authority content","ranking tactics","case study"],
+    read: 6, source: "linkedin",
+    image: "images/beyond-chatgpt-5-seo-tactics-actually-ranked-my.webp",
+    alt: "Cover image for “Beyond ChatGPT: 5 SEO Tactics That Actually Ranked My Content in 2026” by K. Premaswini"
+  },
+  {
+    title: "Why Your Page Is Not Indexed on Google, and How to Fix It Step by Step",
+    url: "https://www.linkedin.com/pulse/why-your-page-indexed-google-how-fix-step-kamatham-premaswini-occkc/",
+    summary: "Google isn't missing your page, it is choosing not to index it. How to diagnose the reason and fix it.",
+    topic: "SEO", tags: ["indexing","technical seo","crawled not indexed","search console"],
+    read: 3, source: "linkedin",
+    image: "images/page-not-indexed-google-fix-step-by-step.webp",
+    alt: "Cover image for “Why Your Page Is Not Indexed on Google, and How to Fix It Step by Step” by K. Premaswini"
+  },
+  {
+    title: "Why Most AI SEO Advice Will Age Badly (And What Smart Brands Are Doing Instead)",
+    url: "https://www.linkedin.com/pulse/why-most-ai-seo-advice-age-badly-what-smart-brands-doing-premaswini-m86rc/",
+    summary: "What worked six months ago is already breaking. The principles smart brands rely on instead of short-lived AI SEO tricks.",
+    topic: "AI Search", tags: ["ai seo","strategy","brand building","future proof"],
+    read: 3, source: "linkedin",
+    image: "images/most-ai-seo-advice-will-age-badly-smart.webp",
+    alt: "Cover image for “Why Most AI SEO Advice Will Age Badly (And What Smart Brands Are Doing Instead)” by K. Premaswini"
+  },
+  {
+    title: "How AI Search Is Killing Your Website Traffic (And What Smart Marketers Are Doing About It)",
+    url: "https://www.linkedin.com/pulse/how-ai-search-killing-yourwebsite-traffic-what-smart-doing-kamatham-pwcjc/",
+    summary: "I analysed traffic data for five ecommerce clients and the pattern was clear. What AI search is doing to clicks, and how to respond.",
+    topic: "AI Search", tags: ["ai search","traffic loss","ecommerce","zero click","case study"],
+    read: 15, source: "linkedin",
+    image: "images/ai-search-killing-website-traffic-smart-marketers-are.webp",
+    alt: "Cover image for “How AI Search Is Killing Your Website Traffic (And What Smart Marketers Are Doing About It)” by K. Premaswini"
+  },
+  {
+    title: "AI Search Is Rewriting the Rules: What Semrush's New Study Reveals About Brand Visibility",
+    url: "https://www.linkedin.com/pulse/ai-search-rewriting-rules-what-semrushs-new-study-brand-premaswini-rzl7e/",
+    summary: "Semrush studied how ChatGPT and Google AI Mode surface brands. The findings challenge long-held assumptions about visibility.",
+    topic: "AI Search", tags: ["semrush study","brand visibility","chatgpt","ai mode"],
+    read: 5, source: "linkedin",
+    image: "images/ai-search-rewriting-rules-semrushs-new-study-reveals.webp",
+    alt: "Cover image for “AI Search Is Rewriting the Rules: What Semrush's New Study Reveals About Brand Visibility” by K. Premaswini"
+  },
+  {
+    title: "How to Create SEO Content That Grows Your Ecommerce Business in the AI Search Era",
+    url: "https://www.linkedin.com/pulse/how-create-seo-content-grows-your-ecommerce-business-ai-premaswini-xruuc/",
+    summary: "Shoppers now find products through voice, chatbots and AI search. How to write ecommerce content that wins in all of them.",
+    topic: "Content", tags: ["ecommerce seo","product content","ai search","content strategy"],
+    read: 5, source: "linkedin",
+    image: "images/create-seo-content-grows-ecommerce-business-ai-search.webp",
+    alt: "Cover image for “How to Create SEO Content That Grows Your Ecommerce Business in the AI Search Era” by K. Premaswini"
+  },
+  {
+    title: "ChatGPT + UPI: India Opens the Door to Conversational Commerce",
+    url: "https://www.linkedin.com/pulse/chatgpt-upi-india-opens-door-conversational-commerce-premaswini-c7nic/",
+    summary: "Buying groceries and paying inside one ChatGPT chat is now possible in India. What UPI in ChatGPT means for brands.",
+    topic: "AI Search", tags: ["chatgpt","upi","india","conversational commerce","ecommerce"],
+    read: 3, source: "linkedin",
+    image: "images/chatgpt-upi-india-opens-door-conversational-commerce.webp",
+    alt: "Cover image for “ChatGPT + UPI: India Opens the Door to Conversational Commerce” by K. Premaswini"
+  },
+  {
+    title: "Reddit vs Google: The SEO Shift You Can't Ignore",
+    url: "https://www.linkedin.com/pulse/reddit-vs-google-seo-shift-you-cant-ignore-kamatham-premaswini-o0vec/",
+    summary: "New data shows AI answers cite Reddit far more than Google. What that shift means for where your brand needs to be present.",
+    topic: "AI Search", tags: ["reddit","ai citations","community seo","brand mentions"],
+    read: 2, source: "linkedin",
+    image: "images/reddit-vs-google-seo-shift-cant-ignore.webp",
+    alt: "Cover image for “Reddit vs Google: The SEO Shift You Can't Ignore” by K. Premaswini"
+  },
+  {
+    title: "How to Rank Your Client's Brand in an AI + Search-First World",
+    url: "https://www.linkedin.com/pulse/how-rank-your-clients-brand-ai-search-first-world-kamatham-premaswini-vcwsc/",
+    summary: "Traditional SEO playbooks no longer guarantee visibility. How agencies can rank client brands across search and AI.",
+    topic: "AI Search", tags: ["brand seo","agency","entity seo","ai visibility"],
+    read: 3, source: "linkedin",
+    image: "images/rank-clients-brand-ai-search-first-world.webp",
+    alt: "Cover image for “How to Rank Your Client's Brand in an AI + Search-First World” by K. Premaswini"
+  },
+  {
+    title: "What Does a Law Firm SEO Company Do?",
+    url: "https://www.linkedin.com/pulse/what-does-law-firm-seo-company-do-kamatham-premaswini-bvpoc/",
+    summary: "Legal is one of the most competitive niches online. What a law firm SEO company actually does, from local to content to links.",
+    topic: "Local SEO", tags: ["law firm seo","legal marketing","local seo","attorneys"],
+    read: 6, source: "linkedin",
+    image: "images/does-law-firm-seo-company-do.webp",
+    alt: "Cover image for “What Does a Law Firm SEO Company Do?” by K. Premaswini"
+  },
+  {
+    title: "8 Proven SEO Strategies for Local Healthcare Practices in 2025",
+    url: "https://www.linkedin.com/pulse/8-proven-seo-strategies-local-healthcare-practices-2025-premaswini-xxqhc/",
+    summary: "Patients now choose clinics through search, not just referrals. Eight local SEO strategies for healthcare practices.",
+    topic: "Local SEO", tags: ["healthcare seo","medical practice","local seo","google business profile"],
+    read: 5, source: "linkedin",
+    image: "images/8-proven-seo-strategies-local-healthcare-practices-2025.webp",
+    alt: "Cover image for “8 Proven SEO Strategies for Local Healthcare Practices in 2025” by K. Premaswini"
+  },
+  {
+    title: "Want Your Hospital to Rank on Google? Here's How",
+    url: "https://www.linkedin.com/pulse/want-your-hospital-rank-google-heres-how-kamatham-premaswini-aggvc/",
+    summary: "Patients research hospitals online before choosing. The SEO basics that help hospitals rank and earn trust.",
+    topic: "Local SEO", tags: ["hospital seo","healthcare","local seo","eeat"],
+    read: 4, source: "linkedin",
+    image: "images/want-hospital-rank-google.webp",
+    alt: "Cover image for “Want Your Hospital to Rank on Google? Here's How” by K. Premaswini"
+  },
+  {
+    title: "Quick Wins for Local SEO in 2025",
+    url: "https://www.linkedin.com/pulse/quick-wins-local-seo-2025-kamatham-premaswini-ekdmc/",
+    summary: "Local SEO is a lifeline for small businesses. Fast, practical wins to get in front of nearby customers.",
+    topic: "Local SEO", tags: ["local seo","quick wins","google business profile","citations"],
+    read: 3, source: "linkedin",
+    image: "images/quick-wins-local-seo-2025.webp",
+    alt: "Cover image for “Quick Wins for Local SEO in 2025” by K. Premaswini"
+  },
+  {
+    title: "Zero-Click Searches: How to Still Win Traffic in 2025",
+    url: "https://www.linkedin.com/pulse/zero-click-searches-how-still-win-traffic-2025-kamatham-premaswini-ep3ec/",
+    summary: "More searches end on the results page. How to keep winning visibility and traffic when users never click.",
+    topic: "SEO", tags: ["zero click","featured snippets","serp features","aeo"],
+    read: 3, source: "linkedin",
+    image: "images/zero-click-searches-still-win-traffic-2025.webp",
+    alt: "Cover image for “Zero-Click Searches: How to Still Win Traffic in 2025” by K. Premaswini"
+  },
+  {
+    title: "Say Goodbye to Outdated Link-Building: Here's What Works Now",
+    url: "https://www.linkedin.com/pulse/say-goodbye-outdated-link-building-heres-what-works-now-premaswini-rcluc/",
+    summary: "Forum spam and bulk links are dead. The link-building approaches that still earn authority today.",
+    topic: "SEO", tags: ["link building","backlinks","digital pr","off page seo"],
+    read: 3, source: "linkedin",
+    image: "images/say-goodbye-outdated-link-building-works-now.webp",
+    alt: "Cover image for “Say Goodbye to Outdated Link-Building: Here's What Works Now” by K. Premaswini"
+  },
+  {
+    title: "Unlocking SEO Success: The Brand Search Strategy for 2025",
+    url: "https://www.linkedin.com/pulse/unlocking-seo-success-brand-search-strategy-2025-kamatham-premaswini-uux5c/",
+    summary: "Brand search volume is becoming a key signal for visibility and rankings. How to grow it and turn it into an SEO advantage.",
+    topic: "SEO", tags: ["brand search","branded queries","entity seo","ranking factors"],
+    read: 3, source: "linkedin",
+    image: "images/unlocking-seo-success-brand-search-strategy-2025.webp",
+    alt: "Cover image for “Unlocking SEO Success: The Brand Search Strategy for 2025” by K. Premaswini"
+  },
+  {
+    title: "Entity SEO: An Easy Way to Rank Higher",
+    url: "https://www.linkedin.com/pulse/entity-seo-easy-way-rank-higher-k-premaswini-vobmc/",
+    summary: "Ranking doesn't have to be a mystery. A simple introduction to entity SEO and how it helps search engines understand you.",
+    topic: "SEO", tags: ["entity seo","knowledge graph","semantic seo"],
+    read: 2, source: "linkedin",
+    image: "images/entity-seo-easy-way-rank-higher.webp",
+    alt: "Cover image for “Entity SEO: An Easy Way to Rank Higher” by K. Premaswini"
+  },
+  {
+    title: "Content Marketing: The Ultimate Sales Driver",
+    url: "https://www.linkedin.com/pulse/content-marketing-ultimate-sales-driver-k-premaswini-wl5qc/",
+    summary: "How valuable, relevant content engages your audience and moves them toward a purchase.",
+    topic: "Content", tags: ["content marketing","sales","conversion"],
+    read: 3, source: "linkedin",
+    image: "images/content-marketing-ultimate-sales-driver.webp",
+    alt: "Cover image for “Content Marketing: The Ultimate Sales Driver” by K. Premaswini"
+  },
+  {
+    title: "Boost Your Business: The Power of SEO for Small Businesses",
+    url: "https://www.linkedin.com/pulse/boost-your-business-power-seo-small-businesses-k-premaswini-gnctc/",
+    summary: "Why a solid SEO strategy matters for small businesses, and how it lifts online visibility and brings in customers.",
+    topic: "SEO", tags: ["small business","seo basics","visibility"],
+    read: 2, source: "linkedin",
+    image: "images/boost-business-power-seo-small-businesses.webp",
+    alt: "Cover image for “Boost Your Business: The Power of SEO for Small Businesses” by K. Premaswini"
+  },
+  {
+    title: "Addressing Fake Leads in Lead Form Campaigns: A Comprehensive Guide",
+    url: "https://www.linkedin.com/pulse/addressing-fake-leads-lead-form-campaigns-guide-k-premaswini-rsvdc/",
+    summary: "A rise in fake leads can wreck your metrics and budget. Why it happens in lead form campaigns and how to filter it out.",
+    topic: "Business & Growth", tags: ["lead generation","paid ads","lead forms","spam leads","ppc"],
+    read: 4, source: "linkedin",
+    image: "images/addressing-fake-leads-lead-form-campaigns-comprehensive-guide.webp",
+    alt: "Cover image for “Addressing Fake Leads in Lead Form Campaigns: A Comprehensive Guide” by K. Premaswini"
+  }
+];
+
+const TAG = {"AI Search":"ai","SEO":"seo","Local SEO":"local","Content":"content","Analytics":"analytics","AI Tools":"tools","Business & Growth":"growth"};
+const ORDER = Object.keys(TAG);
+const PAGE = 15; let shown = PAGE;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad = n => String(n).padStart(2, "0");
+const total = ARTICLES.length;
+ARTICLES.forEach((a, i) => a.no = total - i);
+let activeTopic = "All";
+const arrow = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+function hl(text, terms){
+  let out = esc(text);
+  terms.forEach(t => { if(t.length > 1) out = out.replace(new RegExp("(" + t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")","gi"), "<mark>$1</mark>"); });
+  return out;
+}
+const linkAttrs = a => a.source === "linkedin" ? ' target="_blank" rel="noopener"' : '';
+const where = a => a.source === "linkedin" ? "Read on LinkedIn ↗" : "Read article";
+
+function feature(a){
+  return `<a class="feature" href="${esc(a.url)}"${linkAttrs(a)}>
+    <div class="art"><img src="${esc(a.image)}" alt="${esc(a.alt)}" width="1200" height="675" fetchpriority="high" decoding="async"><span class="latest mono">Latest</span></div>
+    <div class="body">
+      <span class="mono">${esc(a.topic)} · ${a.read} min read</span>
+      <h2>${esc(a.title)}</h2>
+      <p>${esc(a.summary)}</p>
+      <div class="go"><span class="mono">${where(a)}</span><span class="play">${arrow}</span></div>
+    </div>
+  </a>`;
+}
+function row(a, terms){
+  return `<a class="row" href="${esc(a.url)}"${linkAttrs(a)}>
+    <div class="num">No.<b>${pad(a.no)}</b></div>
+    <img class="thumb" src="${esc(a.image)}" alt="${esc(a.alt)}" width="1200" height="675" loading="lazy" decoding="async">
+    <div>
+      <h3>${hl(a.title, terms)}</h3>
+      <p>${hl(a.summary, terms)}</p>
+      <div class="meta"><span class="tag ${TAG[a.topic] || ''}">${esc(a.topic)}</span><span class="mono">${a.read} min read</span><span class="mono">${where(a)}</span></div>
+    </div>
+    <span class="play">${arrow}</span>
+  </a>`;
+}
+function score(a, terms){
+  if(!terms.length) return 1;
+  const T = a.title.toLowerCase(), S = a.summary.toLowerCase(), G = a.tags.join(" ").toLowerCase(), P = a.topic.toLowerCase();
+  let s = 0;
+  for(const t of terms){
+    let h = 0;
+    if(T.includes(t)) h += 5; if(G.includes(t)) h += 3; if(P.includes(t)) h += 2; if(S.includes(t)) h += 1;
+    if(!h) return 0;
+    s += h;
+  }
+  return s;
+}
+function render(){
+  const raw = $("#q").value.trim(), terms = raw.toLowerCase().split(/\s+/).filter(Boolean);
+  let list = ARTICLES.filter(a => activeTopic === "All" || a.topic === activeTopic)
+    .map(a => [a, score(a, terms)]).filter(x => x[1] > 0);
+  if(terms.length) list.sort((x, y) => y[1] - x[1]);
+  list = list.map(x => x[0]);
+  const showFeature = !terms.length && activeTopic === "All";
+  $("#feature-slot").innerHTML = showFeature ? feature(ARTICLES[0]) : "";
+  const rows = showFeature ? list.slice(1) : list;
+  const limited = !terms.length && rows.length > shown;
+  $("#results").innerHTML = (limited ? rows.slice(0, shown) : rows).map(a => row(a, terms)).join("");
+  $("#more").style.display = limited ? "block" : "none";
+  $("#more").textContent = `Show all ${rows.length} articles`;
+  $("#empty").style.display = list.length ? "none" : "block";
+  $("#lib-title").textContent = terms.length ? `Results for “${raw}”` : (activeTopic === "All" ? "All articles" : activeTopic);
+  $("#lib-count").textContent = showFeature ? `${total} articles` : `${list.length} found`;
+}
+function buildFilters(){
+  const topics = ["All", ...[...new Set(ARTICLES.map(a => a.topic))].sort((x, y) => ORDER.indexOf(x) - ORDER.indexOf(y))];
+  $("#filters").innerHTML = topics.map(t => {
+    const n = t === "All" ? total : ARTICLES.filter(a => a.topic === t).length;
+    return `<button class="chip" type="button" data-t="${esc(t)}" aria-pressed="${t === activeTopic}">${esc(t)}<span class="n">${n}</span></button>`;
+  }).join("");
+  $("#filters").onclick = e => {
+    const b = e.target.closest(".chip"); if(!b) return;
+    activeTopic = b.dataset.t; shown = PAGE;
+    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.t === activeTopic));
+    render();
+  };
+  $("#stat-total").textContent = total;
+}
+(function syncSchema(){
+  const el = document.querySelector('script[type="application/ld+json"]');
+  try{
+    const d = JSON.parse(el.textContent);
+    d["@graph"].find(n => n["@type"] === "ItemList").itemListElement = ARTICLES.map((a, i) => ({
+      "@type":"ListItem","position":i + 1,
+      "item":{"@type":"Article","headline":a.title,"url":a.url,"author":{"@id":"https://premaswini.github.io/#person"},"about":a.topic,"image":{"@type":"ImageObject","url":"https://premaswini.github.io/blog/"+a.image,"width":1200,"height":675,"caption":a.alt}}
+    }));
+    el.textContent = JSON.stringify(d);
+  }catch(e){}
+})();
+$("#q").addEventListener("input", render);
+$("#more").addEventListener("click", () => { shown = Infinity; render(); });
+document.addEventListener("keydown", e => {
+  if(e.key === "/" && document.activeElement !== $("#q")){ e.preventDefault(); $("#q").focus(); }
+  if(e.key === "Escape" && document.activeElement === $("#q")){ $("#q").value = ""; render(); }
+});
+$("#yr").textContent = new Date().getFullYear();
+buildFilters();
+render();
+</script>
+</body>
+</html>
