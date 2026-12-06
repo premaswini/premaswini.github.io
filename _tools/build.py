@@ -8,6 +8,7 @@ the /blog/ entry in sitemap.xml and the Knowledge Hub section of llms.txt.
 --covers also regenerates the cover images in blog/images.
 """
 import html, json, re, subprocess, sys
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 from datetime import date
 from pathlib import Path
 
@@ -39,6 +40,16 @@ def load():
         a.setdefault("source", "linkedin")
         a["image"] = f"images/{a['slug']}.webp"
         a["alt"] = f"Cover image for “{a['title']}” by K. Premaswini"
+    pages = json.loads((TOOLS / "pages.json").read_text())
+    for a in arts:
+        pg = pages.get(a["url"])
+        if pg:
+            a["page"] = pg
+            a["linkedin"] = a["url"]
+            a["url"] = HUB + pg["slug"] + "/"
+            a["source"] = "site"
+            a["slug"] = pg["slug"]
+            a["image"] = f"images/{a['slug']}.webp"
     slugs = [a["slug"] for a in arts]
     dups = {s for s in slugs if slugs.count(s) > 1}
     if dups:
@@ -88,10 +99,17 @@ def chips(arts):
     return "".join(out)
 
 
+def onsite(url, arts):
+    for a in arts:
+        if a.get("linkedin") == url:
+            return a["url"]
+    return url
+
+
 def faq_html(faq):
     return "\n".join(f'''        <div class="qa">
           <h3>{e(f["q"])}</h3>
-          <p>{e(f["a"])} <a href="{e(f["link"])}" target="_blank" rel="noopener">{e(f["label"])} ↗</a></p>
+          <p>{e(f["a"])} <a href="{e(f["link"])}"{"" if f["link"].startswith(SITE) else ' target="_blank" rel="noopener"'}>{e(f["label"])}{"" if f["link"].startswith(SITE) else " ↗"}</a></p>
         </div>''' for f in faq)
 
 
@@ -172,6 +190,13 @@ def build_page(arts, faq):
     (ROOT / "blog" / "index.html").write_text(t)
 
 
+def pubdate(a):
+    if "published" not in a:
+        return ""
+    d = date.fromisoformat(a["published"])
+    return f"\n    <pubDate>{d:%a, %d %b %Y} 09:00:00 +0530</pubDate>"
+
+
 def build_feed(arts):
     items = "\n".join(f'''  <item>
     <title>{e(a["title"])}</title>
@@ -179,7 +204,7 @@ def build_feed(arts):
     <guid isPermaLink="true">{e(a["url"])}</guid>
     <description>{e(a["summary"])}</description>
     <category>{e(a["topic"])}</category>
-    <dc:creator>K. Premaswini</dc:creator>
+    <dc:creator>K. Premaswini</dc:creator>{pubdate(a)}
     <enclosure url="{HUB}{a["image"]}" type="image/webp" length="0"/>
   </item>''' for a in arts)
     feed = f'''<?xml version="1.0" encoding="UTF-8"?>
@@ -208,6 +233,12 @@ def build_sitemap(arts):
     block = "  <url>\n    <loc>" + HUB + "</loc>\n    <lastmod>" + TODAY.isoformat() + "</lastmod>\n" + \
         "".join(f"    <image:image><image:loc>{u}</image:loc></image:image>\n" for u in imgs) + "  </url>\n"
     s = re.sub(r"  <url>\s*<loc>" + re.escape(HUB) + r"</loc>.*?</url>\n", "", s, flags=re.S)
+    for a in arts:
+        if a["source"] != "site":
+            continue
+        s = re.sub(r"  <url>\s*<loc>" + re.escape(a["url"]) + r"</loc>.*?</url>\n", "", s, flags=re.S)
+        block += (f"  <url>\n    <loc>{a['url']}</loc>\n    <lastmod>{a['modified']}</lastmod>\n"
+                  f"    <image:image><image:loc>{HUB}{a['image']}</image:loc></image:image>\n  </url>\n")
     s = s.replace("</urlset>", block + "</urlset>")
     path.write_text(s)
 
@@ -235,11 +266,15 @@ def build_llms(arts):
 if __name__ == "__main__":
     arts = load()
     faq = json.loads((TOOLS / "faq.json").read_text())
+    for f in faq:
+        f["link"] = onsite(f["link"], arts)
     if "--covers" in sys.argv:
         tmp = TOOLS / ".arts.json"
         tmp.write_text(json.dumps(arts))
         subprocess.run([sys.executable, str(TOOLS / "covers.py"), str(tmp), str(ROOT / "blog" / "images")], check=True)
         tmp.unlink()
+    import articles as article_builder
+    article_builder.build_all(arts)
     build_page(arts, faq)
     build_feed(arts)
     build_sitemap(arts)

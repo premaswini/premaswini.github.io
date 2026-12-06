@@ -1,0 +1,108 @@
+{
+  "https://www.linkedin.com/pulse/chatgpt-just-gave-businesses-profile-heres-what-means-premaswini-l6juf/": {
+    "slug": "businesses-in-chatgpt-profile-seo-local-search",
+    "md": "chatgpt-business-profile.md",
+    "seo_title": "Businesses in ChatGPT: What It Means for SEO and Local Search",
+    "description": "OpenAI's Businesses in ChatGPT explained: how claiming works, who qualifies, what Business Hub metrics count, and a 9-step checklist for SEO and local search.",
+    "keywords": [
+      "Businesses in ChatGPT",
+      "ChatGPT Business Hub",
+      "ChatGPT business profile",
+      "Business Agent",
+      "local SEO",
+      "GEO",
+      "AI discovery"
+    ],
+    "takeaways": [
+      "Businesses in ChatGPT (beta, 10 November 2026) lets a business claim, verify and correct its profile inside ChatGPT and see how often ChatGPT shows it.",
+      "Claiming is not ranking: OpenAI says ChatGPT keeps making independent recommendations and a profile guarantees no better placement.",
+      "For online businesses, a mention only counts when ChatGPT references your website, so the goal is getting your own site cited, not just your brand named.",
+      "Local claims and Business Agents are U.S.-only for now. Google Business Profile is still the foundation; the ChatGPT profile is a new layer on top."
+    ]
+  },
+  "https://www.linkedin.com/pulse/adding-schema-didnt-boost-ai-citations-heres-what-found-premaswini-aqevf/": {
+    "slug": "schema-markup-ai-citations-ahrefs-study",
+    "md": "schema-ai-citations.md",
+    "seo_title": "Does Schema Markup Boost AI Citations? What Ahrefs Found",
+    "description": "Ahrefs tested 1,885 pages that added schema and found no measurable lift in AI citations. What the study means and what to do instead to get cited by AI.",
+    "keywords": [
+      "schema markup",
+      "JSON-LD",
+      "AI citations",
+      "AEO",
+      "structured data",
+      "Ahrefs study",
+      "ChatGPT",
+      "Google AI Mode"
+    ],
+    "takeaways": [
+      "Adding schema did not measurably increase AI citations: +2.4% in Google AI Mode and +2.2% in ChatGPT, neither statistically different from zero.",
+      "A separate searchVIU test found ChatGPT, Claude, Perplexity, Gemini and Google AI Mode read visible text, not JSON-LD, when fetching a page.",
+      "Schema still helps search engines understand your entity and powers rich results, so keep it, but don't sell it as an AI hack.",
+      "To get cited, put facts in visible text, keep entity details consistent and earn mentions on pages AI already trusts."
+    ]
+  },
+  "https://www.linkedin.com/pulse/i-recommended-llmstxt-crawler-logs-changed-my-mind-premaswini-oxddf/": {
+    "slug": "does-llms-txt-work-crawler-logs",
+    "md": "llms-txt-crawler-logs.md",
+    "seo_title": "Does llms.txt Work? What AI Crawler Logs Show",
+    "description": "Crawler studies show 97% of llms.txt files got zero requests and Google doesn't support it. Where llms.txt still helps, and what to do instead for AI search.",
+    "keywords": [
+      "llms.txt",
+      "AI crawlers",
+      "GEO",
+      "crawler logs",
+      "GPTBot",
+      "technical SEO",
+      "AI search visibility"
+    ],
+    "takeaways": [
+      "Almost no one reads llms.txt: in an Ahrefs study of 137,210 domains, 97% of llms.txt files received zero requests in May 2026.",
+      "Google doesn't support llms.txt and lists it among things you don't need for AI Overviews and AI Mode.",
+      "It still makes sense on documentation and developer sites, because coding agents do read it.",
+      "Spend the time on crawlable HTML, answer-first pages, clear structure and reading your own server logs."
+    ]
+  },
+  "https://www.linkedin.com/pulse/13184-ai-citations-reveal-where-chatgpt-perplexity-get-premaswini-cmnyf/": {
+    "slug": "ai-citation-sources-chatgpt-perplexity-gemini-claude",
+    "md": "ai-citations-study.md",
+    "seo_title": "Where AI Assistants Get Answers: 13,184 Citations Studied",
+    "description": "13,184 AI citations show ChatGPT, Claude, Gemini and Perplexity rarely cite the same sources or Google's top 10. What each prefers, and how to get cited.",
+    "keywords": [
+      "AI citations",
+      "GEO",
+      "ChatGPT sources",
+      "Perplexity citations",
+      "Gemini",
+      "Claude",
+      "AI search visibility"
+    ],
+    "takeaways": [
+      "All four AI assistants cited the same website for the same question only 1.7% of the time, so GEO is four channels, not one.",
+      "Only 10% to 30% of domains cited by AI were also in Google's top 10.",
+      "ChatGPT prefers primary sources, Gemini leans on Reddit and listicles, Claude favours review sites, and Perplexity cites LinkedIn most.",
+      "Track mentions and citations separately, weekly, and judge trends over three weeks or more."
+    ]
+  },
+  "https://www.linkedin.com/pulse/how-track-ai-traffic-ga4-search-console-without-wrong-premaswini-czukf/": {
+    "slug": "track-ai-traffic-ga4-search-console",
+    "md": "track-ai-traffic-ga4.md",
+    "seo_title": "How to Track AI Traffic in GA4 and Search Console (2026 Guide)",
+    "description": "Track AI traffic with GA4's AI Assistants channel, a custom channel group, Search Console's generative AI report, Bing AI Performance and server logs.",
+    "keywords": [
+      "track AI traffic GA4",
+      "GA4 AI Assistants channel",
+      "Search Console generative AI report",
+      "Bing AI Performance",
+      "AI crawlers",
+      "server logs",
+      "AI referral traffic"
+    ],
+    "takeaways": [
+      "\"AI traffic\" is four different events: crawl, citation, click and outcome. Report each one separately with the source that measures it.",
+      "GA4's native AI Assistants channel (since 13 May 2026) is a floor: referrers get lost and Google AI Overviews and AI Mode are excluded.",
+      "Search Console's generative AI report shows impressions, but AI Overview and AI Mode clicks stay blended into organic search.",
+      "Add a custom AI Search channel above Referral, use Source Group for history, and read server logs for AI crawler activity."
+    ]
+  }
+}

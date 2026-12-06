@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Track AI Traffic in GA4 and Search Console (2026 Guide)</title>
+<meta name="description" content="Track AI traffic with GA4&#x27;s AI Assistants channel, a custom channel group, Search Console&#x27;s generative AI report, Bing AI Performance and server logs.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Kamatham Premaswini">
+<link rel="canonical" href="https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/">
+<link rel="alternate" type="application/rss+xml" title="SEO &amp; AI Search Knowledge Hub by K. Premaswini" href="https://premaswini.github.io/blog/feed.xml">
+<link rel="icon" href="/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kamatham Premaswini">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)">
+<meta property="og:description" content="Track AI traffic with GA4&#x27;s AI Assistants channel, a custom channel group, Search Console&#x27;s generative AI report, Bing AI Performance and server logs.">
+<meta property="og:url" content="https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/">
+<meta property="og:image" content="https://premaswini.github.io/blog/images/track-ai-traffic-ga4-search-console.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Cover image for “How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)” by K. Premaswini">
+<meta property="article:published_time" content="2026-08-16">
+<meta property="article:modified_time" content="2026-12-06">
+<meta property="article:author" content="https://www.linkedin.com/in/k-premaswini">
+<meta property="article:section" content="Analytics">
+<meta property="article:tag" content="track AI traffic GA4">
+<meta property="article:tag" content="GA4 AI Assistants channel">
+<meta property="article:tag" content="Search Console generative AI report">
+<meta property="article:tag" content="Bing AI Performance">
+<meta property="article:tag" content="AI crawlers">
+<meta property="article:tag" content="server logs">
+<meta property="article:tag" content="AI referral traffic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)">
+<meta name="twitter:description" content="Track AI traffic with GA4&#x27;s AI Assistants channel, a custom channel group, Search Console&#x27;s generative AI report, Bing AI Performance and server logs.">
+<meta name="twitter:image" content="https://premaswini.github.io/blog/images/track-ai-traffic-ga4-search-console.jpg">
+<link rel="preload" as="image" href="/blog/images/track-ai-traffic-ga4-search-console.webp" type="image/webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/#article",
+   "headline": "How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)",
+   "name": "How to Track AI Traffic in GA4 and Search Console (2026 Guide)",
+   "description": "Track AI traffic with GA4's AI Assistants channel, a custom channel group, Search Console's generative AI report, Bing AI Performance and server logs.",
+   "url": "https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/"
+   },
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://premaswini.github.io/blog/images/track-ai-traffic-ga4-search-console.jpg",
+    "width": 1200,
+    "height": 675,
+    "caption": "Cover image for “How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)” by K. Premaswini"
+   },
+   "thumbnailUrl": "https://premaswini.github.io/blog/images/track-ai-traffic-ga4-search-console.webp",
+   "datePublished": "2026-08-16",
+   "dateModified": "2026-12-06",
+   "author": {
+    "@type": "Person",
+    "@id": "https://premaswini.github.io/#person",
+    "name": "Kamatham Premaswini",
+    "url": "https://premaswini.github.io/",
+    "sameAs": [
+     "https://www.linkedin.com/in/k-premaswini"
+    ]
+   },
+   "publisher": {
+    "@id": "https://premaswini.github.io/#person"
+   },
+   "isPartOf": {
+    "@id": "https://premaswini.github.io/blog/#hub"
+   },
+   "articleSection": "Analytics",
+   "keywords": "track AI traffic GA4, GA4 AI Assistants channel, Search Console generative AI report, Bing AI Performance, AI crawlers, server logs, AI referral traffic",
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "track AI traffic GA4"
+    },
+    {
+     "@type": "Thing",
+     "name": "GA4 AI Assistants channel"
+    },
+    {
+     "@type": "Thing",
+     "name": "Search Console generative AI report"
+    }
+   ],
+   "abstract": "\"AI traffic\" is four different events: crawl, citation, click and outcome. Report each one separately with the source that measures it. GA4's native AI Assistants channel (since 13 May 2026) is a floor: referrers get lost and Google AI Overviews and AI Mode are excluded. Search Console's generative AI report shows impressions, but AI Overview and AI Mode clicks stay blended into organic search. Add a custom AI Search channel above Referral, use Source Group for history, and read server logs for AI crawler activity.",
+   "wordCount": 2373,
+   "timeRequired": "PT10M",
+   "inLanguage": "en",
+   "sameAs": [
+    "https://www.linkedin.com/pulse/how-track-ai-traffic-ga4-search-console-without-wrong-premaswini-czukf/"
+   ],
+   "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+     ".dek",
+     ".takeaways"
+    ]
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://premaswini.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Knowledge Hub",
+     "item": "https://premaswini.github.io/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)",
+     "item": "https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://premaswini.github.io/blog/track-ai-traffic-ga4-search-console/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Can GA4 track AI traffic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Partially. Since May 13, GA4 automatically classifies referrals from recognized AI assistants into its AI Assistants channel. It does not provide a complete view of AI referrals, and Google AI Overviews and AI Mode are excluded from that channel."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Search Console show AI Overview clicks?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The generative AI performance report provides impressions and related dimensions such as pages, countries, devices, and dates. AI Overview and AI Mode clicks remain blended into overall Web search traffic."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my ChatGPT traffic show as Direct?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The referrer may not have survived the journey. Native apps, in-app browsers, and copied links can remove referrer information, leaving GA4 without a reliable source."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I see AI traffic from before May 2026?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the Source Group dimension. Google's release notes state that Source Group is populated retroactively and includes built-in grouping for sources such as ChatGPT and Perplexity."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Perplexity included in GA4's AI Assistants channel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google's documentation names several recognized assistants but does not publish the complete list. Perplexity appears in Source Group. If Perplexity matters to your reporting, include it in your custom channel rules and verify the resulting source data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a paid AI visibility tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not for the basic measurement stack. Search Console, GA4, Bing Webmaster Tools, and server logs can establish a strong baseline for impressions, identifiable referrals, Microsoft-surface citations, crawler activity, and measurable conversions. Paid tools become more useful when you need prompt-level tracking across multiple AI systems, competitive comparisons, or systematic citation and mention monitoring."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  :root{
+    --bg:#ffffff; --bg-2:#f7f7f5; --ink:#111111; --ink-2:#2b2b2b; --muted:#6e6e6e; --line:#ebebeb;
+    --accent:#c2452f; --accent-soft:#fdeeea; --forest:#123f36; --forest-soft:#e9f1ee;
+    --sans:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:100px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:1.6px;text-transform:uppercase}
+  .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:99}
+
+  header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:44px;height:44px;border-radius:10px;object-fit:cover;filter:grayscale(1)}
+  .brand b{display:block;font-size:18px;font-weight:700;letter-spacing:-.3px;line-height:1.1}
+  .brand .mono{color:var(--muted);font-size:10px;letter-spacing:2px}
+  nav.top{display:flex;gap:6px}
+  nav.top a{font-size:15px;font-weight:500;color:var(--ink-2);padding:8px 15px;border-radius:999px;text-decoration:none}
+  nav.top a:hover{background:var(--bg-2)}
+  nav.top a.on{background:var(--accent-soft);color:var(--accent)}
+  @media(max-width:820px){nav.top a:not(.on){display:none}}
+
+  .crumbs{font-size:14px;color:var(--muted);padding:28px 0 0}
+  .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .crumbs li+li:before{content:"/";margin-right:8px;color:#c9c9c9}
+  .crumbs a{text-decoration:none}.crumbs a:hover{color:var(--ink)}
+
+  .head{max-width:860px;padding:26px 0 0}
+  .kicker{color:var(--accent);margin:0 0 16px}
+  h1{font-size:clamp(34px,4.6vw,56px);line-height:1.06;font-weight:800;letter-spacing:-1.8px;margin:0 0 18px}
+  .dek{font-size:clamp(19px,2vw,22px);line-height:1.5;color:var(--ink-2);margin:0 0 26px;letter-spacing:-.2px}
+  .byline{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px}
+  .byline img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+  .byline .who a{font-weight:700;text-decoration:none}
+  .byline .who span{display:block;color:var(--muted);font-size:13.5px}
+  .byline .dates{margin-left:auto;color:var(--muted);font-size:13.5px;text-align:right}
+  @media(max-width:640px){.byline .dates{margin-left:0;text-align:left;width:100%}}
+
+  .cover{margin:30px 0 0;max-width:860px}
+  .cover img{width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;display:block;background:var(--bg-2)}
+
+  .grid{display:grid;grid-template-columns:minmax(0,720px) 260px;gap:64px;justify-content:space-between;padding:40px 0 0}
+  @media(max-width:1020px){.grid{grid-template-columns:1fr}.toc-side{display:none}}
+
+  .takeaways{background:var(--forest-soft);border-radius:14px;padding:24px 28px;margin:0 0 36px}
+  .takeaways h2{font-size:14px;font-family:var(--mono);letter-spacing:1.6px;text-transform:uppercase;color:var(--forest);margin:0 0 12px;font-weight:500}
+  .takeaways ul{margin:0;padding-left:20px}
+  .takeaways li{margin:0 0 8px;font-size:17px}
+
+  .toc-inline{border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:0 0 36px}
+  .toc-inline summary{cursor:pointer;font-weight:700}
+  .toc ol{margin:10px 0 0;padding-left:18px;font-size:15.5px;line-height:1.5}
+  .toc li{margin:0 0 8px}
+  .toc a{text-decoration:none;color:var(--ink-2)}.toc a:hover{color:var(--accent)}
+  @media(min-width:1021px){.toc-inline{display:none}}
+  .toc-side .sticky{position:sticky;top:110px;max-height:calc(100vh - 130px);overflow:auto}
+  .toc-side .mono{color:var(--muted);display:block;margin:0 0 12px}
+  .toc-side ol{list-style:none;padding:0;border-left:1px solid var(--line)}
+  .toc-side li{margin:0;padding:6px 0 6px 14px}
+  .toc-side a{font-size:14px}
+  .toc-side .cta{margin-top:24px;background:var(--bg-2);border-radius:12px;padding:18px;font-size:14.5px;line-height:1.5}
+  .toc-side .cta a.btn{display:block;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:10px;margin-top:12px;font-weight:600;text-decoration:none}
+
+  .body h2{font-size:28px;line-height:1.2;letter-spacing:-.7px;font-weight:800;margin:48px 0 14px}
+  .body h3{font-size:21px;line-height:1.3;letter-spacing:-.3px;font-weight:700;margin:32px 0 10px}
+  .body p{margin:0 0 20px}
+  .body ul,.body ol{margin:0 0 22px;padding-left:24px}
+  .body li{margin:0 0 9px}
+  .body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+  .body strong{font-weight:700}
+  .body .table{overflow-x:auto;margin:0 0 26px;border:1px solid var(--line);border-radius:12px}
+  .body table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.5}
+  .body th,.body td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  .body th{background:var(--bg-2);font-weight:700}
+  .body tr:last-child td{border-bottom:0}
+  .body pre{background:#111;color:#f3f3f3;border-radius:12px;padding:18px;overflow-x:auto;font-size:14px;line-height:1.55;margin:0 0 24px}
+  .body code{font-family:var(--mono);font-size:.88em}
+  .body p code,.body li code{background:var(--bg-2);padding:2px 6px;border-radius:5px}
+  .body .faq h3{font-size:19px;margin-top:26px}
+
+  .origin{margin:40px 0 0;padding:18px 22px;background:var(--bg-2);border-radius:12px;font-size:15.5px}
+  .origin a{color:var(--accent);font-weight:600}
+
+  .author{margin:40px 0 0;border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:96px 1fr;gap:22px;align-items:start}
+  .author img{width:96px;height:96px;border-radius:14px;object-fit:cover}
+  .author .mono{color:var(--muted)}
+  .author h2{font-size:22px;margin:6px 0 6px;letter-spacing:-.4px}
+  .author p{margin:0 0 14px;font-size:16px;color:var(--ink-2)}
+  .author .links{display:flex;gap:10px;flex-wrap:wrap}
+  .author .links a{font-size:14.5px;font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+  .author .links a.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+  @media(max-width:560px){.author{grid-template-columns:1fr}}
+
+  .related{margin:72px 0 0;padding:48px 0 0;border-top:1px solid var(--ink)}
+  .related h2{font-size:26px;font-weight:800;letter-spacing:-.6px;margin:0 0 22px}
+  .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+  .rel a{text-decoration:none;display:block}
+  .rel img{width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;display:block;margin-bottom:12px;background:var(--bg-2)}
+  .rel .mono{color:var(--accent);font-size:11px}
+  .rel h3{font-size:18px;line-height:1.3;margin:6px 0 0;letter-spacing:-.3px}
+  .rel a:hover h3{color:var(--accent)}
+  .all{display:inline-block;margin-top:28px;font-weight:600;color:var(--accent)}
+
+  footer{margin-top:80px;border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+  @media(max-width:600px){.wrap{padding:0 20px}body{font-size:17px}.brand .mono{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#article">Skip to article</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/premaswini-photo.jpg" alt="" width="44" height="44">
+      <span><b>K. Premaswini</b><span class="mono">SEO · AEO · GEO Notes</span></span>
+    </a>
+    <nav class="top" aria-label="Main">
+      <a href="/">Portfolio</a>
+      <a href="/#work">Case Studies</a>
+      <a class="on" href="/blog/">Knowledge Hub</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <article id="article" class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Knowledge Hub</a></li>
+        <li><a href="/blog/#library" aria-label="Analytics articles">Analytics</a></li>
+      </ol>
+    </nav>
+
+    <div class="head">
+      <p class="kicker mono">Analytics · 10 min read</p>
+      <h1>How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)</h1>
+      <p class="dek">A free stack of GA4, Search Console, Bing and server logs to measure AI crawls, citations, clicks and conversions accurately.</p>
+      <div class="byline">
+        <img src="/premaswini-photo.jpg" alt="Kamatham Premaswini" width="44" height="44">
+        <div class="who"><a href="/" rel="author">K. Premaswini</a><span>Senior SEO &amp; AI Search Strategist</span></div>
+        <div class="dates">Published <time datetime="2026-08-16">16 August 2026</time><br>Updated <time datetime="2026-12-06">6 December 2026</time></div>
+      </div>
+    </div>
+
+    <figure class="cover">
+      <img src="/blog/images/track-ai-traffic-ga4-search-console.webp" alt="Cover image for “How to Track AI Traffic in GA4 and Search Console (Without Reporting the Wrong Number)” by K. Premaswini" width="1200" height="675" fetchpriority="high" decoding="async">
+    </figure>
+
+    <div class="grid">
+      <div>
+        <section class="takeaways" aria-labelledby="tldr">
+          <h2 id="tldr">Key takeaways</h2>
+          <ul>
+            <li>&quot;AI traffic&quot; is four different events: crawl, citation, click and outcome. Report each one separately with the source that measures it.</li>
+            <li>GA4&#x27;s native AI Assistants channel (since 13 May 2026) is a floor: referrers get lost and Google AI Overviews and AI Mode are excluded.</li>
+            <li>Search Console&#x27;s generative AI report shows impressions, but AI Overview and AI Mode clicks stay blended into organic search.</li>
+            <li>Add a custom AI Search channel above Referral, use Source Group for history, and read server logs for AI crawler activity.</li>
+          </ul>
+        </section>
+
+        <details class="toc toc-inline">
+          <summary>In this article</summary>
+          <ol>
+            <li><a href="#ai-measurement-changed-has-your-reporting">AI measurement changed. Has your reporting?</a></li>
+            <li><a href="#what-changed-in-2026">What changed in 2026</a></li>
+            <li><a href="#stop-calling-four-different-things-ai-traffic">Stop calling four different things &quot;AI traffic&quot;</a></li>
+            <li><a href="#what-search-console-shows-now">What Search Console shows now</a></li>
+            <li><a href="#why-you-still-cannot-isolate-ai-overview-clicks">Why you still cannot isolate AI Overview clicks</a></li>
+            <li><a href="#how-to-tell-if-you-have-the-search-console-report">How to tell if you have the Search Console report</a></li>
+            <li><a href="#how-to-track-ai-traffic-in-ga4">How to track AI traffic in GA4</a></li>
+            <li><a href="#why-the-native-number-is-a-floor">Why the native number is a floor</a></li>
+            <li><a href="#build-a-custom-channel-group">Build a custom channel group</a></li>
+            <li><a href="#the-source-group-backfill">The Source Group backfill</a></li>
+            <li><a href="#verify-before-you-report">Verify before you report</a></li>
+            <li><a href="#add-bing-webmaster-tools-for-citation-data">Add Bing Webmaster Tools for citation data</a></li>
+            <li><a href="#read-your-server-logs">Read your server logs</a></li>
+            <li><a href="#ai-crawler-user-agents-to-watch">AI crawler user agents to watch</a></li>
+            <li><a href="#a-starting-server-log-query">A starting server-log query</a></li>
+            <li><a href="#the-traffic-you-will-never-see-cleanly">The traffic you will never see cleanly</a></li>
+            <li><a href="#about-the-35-to-70-figure">About the &quot;35% to 70%&quot; figure</a></li>
+            <li><a href="#a-reporting-framework-that-survives-a-client-call">A reporting framework that survives a client call</a></li>
+            <li><a href="#5-mistakes-that-produce-wrong-numbers">5 mistakes that produce wrong numbers</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#what-to-do-this-week">What to do this week</a></li>
+            <li><a href="#sources-and-further-reading">Sources and further reading</a></li>
+          </ol>
+        </details>
+
+        <div class="body">
+<p><strong>The free GA4, Search Console, Bing and server-log stack for tracking crawl, citations, clicks and conversions.</strong> AI traffic is becoming measurable. But the numbers are still easy to get wrong.</p>
+<h2 id="ai-measurement-changed-has-your-reporting">AI measurement changed. Has your reporting?</h2>
+<p>Between February and June 2026, Google and Microsoft introduced several changes to how AI visibility, referrals, and citations can be measured. If your reporting setup was built before these changes, it is likely missing important signals. If you are relying only on default reporting, you may be reporting a floor as if it were the total.</p>
+<p>The good news is that you do not need a paid AI visibility platform to build a useful baseline. Search Console, GA4, Bing Webmaster Tools, and server or CDN logs can cover most of the measurable layers.</p>
+<p>The important part is knowing what each source actually proves.</p>
+<h2 id="what-changed-in-2026">What changed in 2026</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 February</td>
+<td>Bing Webmaster Tools launched AI Performance in public preview, providing citation data for Copilot and Bing AI summaries.</td>
+</tr>
+<tr>
+<td>13 May</td>
+<td>GA4 added native AI Assistant traffic measurement.</td>
+</tr>
+<tr>
+<td>3 June</td>
+<td>Search Console launched Generative AI performance reports for Search and Discover.</td>
+</tr>
+<tr>
+<td>11 June</td>
+<td>GA4 added the Source Group dimension, with historical data backfilled.</td>
+</tr>
+<tr>
+<td>16 June</td>
+<td>Bing expanded AI Performance with Intents, Topics, Citation Share, and Compare.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="stop-calling-four-different-things-ai-traffic">Stop calling four different things "AI traffic"</h2>
+<p>Most AI measurement confusion comes from collapsing four separate events into one metric. They happen at different points in the journey and are measured by different systems.</p>
+<p><strong>1. Crawl.</strong> An AI system requests your page. Server or CDN logs are the most direct measurement. This layer is the most complete, subject to bot identification and log coverage.</p>
+<p><strong>2. Citation.</strong> Your URL appears as a source in an AI-generated answer. Search Console exposes impressions for Google's generative AI features, while Bing AI Performance exposes citation data for Microsoft surfaces. This layer is only partially visible.</p>
+<p><strong>3. Click.</strong> A human clicks a link from an AI assistant to your site. GA4 can identify some chatbot referrals, but referrers can be lost and Google AI Overview and AI Mode clicks remain blended into organic search.</p>
+<p><strong>4. Outcome.</strong> The visitor completes a key event or conversion. GA4 can measure outcomes for sessions it can identify, but it cannot recover attribution that was already lost upstream.</p>
+<p>A page can be crawled repeatedly and never be cited. It can be cited and never receive a click. It can receive clicks and still fail to generate a conversion.</p>
+<p>So do not report one number called "AI traffic" without naming the layer it represents.</p>
+<h2 id="what-search-console-shows-now">What Search Console shows now</h2>
+<p>Google launched the Generative AI performance report on June 3. The report covers AI Overviews and AI Mode in Search, plus generative AI features in Discover.</p>
+<ul>
+<li><strong>Impressions:</strong> how often URLs appeared in generative AI features.</li>
+<li><strong>Pages:</strong> which URLs appeared.</li>
+<li><strong>Countries:</strong> visibility by country.</li>
+<li><strong>Devices:</strong> device breakdown for Search.</li>
+<li><strong>Dates:</strong> hourly, daily, weekly, and monthly views.</li>
+</ul>
+<p>What it does not provide in the report is just as important: clicks, CTR, average position, and queries.</p>
+<p>The practical takeaway is simple: Search Console can tell you that your pages appeared in Google's generative AI features. It does not give you a clean AI Overview or AI Mode click count.</p>
+<h2 id="why-you-still-cannot-isolate-ai-overview-clicks">Why you still cannot isolate AI Overview clicks</h2>
+<p>Google's documentation places AI Overview and AI Mode traffic inside the overall Search Console Web search type. Those clicks are blended with other organic search traffic.</p>
+<p>The clicks exist in your data. They just cannot be separated into an AI Overview or AI Mode click metric.</p>
+<p>GA4 has a related limitation from the other direction. Its AI Assistants channel covers recognized chatbot referrals, but excludes Google's AI Overviews and AI Mode. Those users are treated as organic search traffic.</p>
+<p>So you can measure generative AI impressions separately, and you can measure total organic clicks, but you cannot divide the latter into a measured AI Overview click count.</p>
+<p>If a vendor claims to have exact Google AI Overview click data, ask whether it is directly measured or modeled.</p>
+<h2 id="how-to-tell-if-you-have-the-search-console-report">How to tell if you have the Search Console report</h2>
+<ol>
+<li>Open Search Console and go to Performance. Look for the dedicated generative AI view next to the standard Search results report.</li>
+<li>If it is not there, the absence does not necessarily indicate a configuration problem. The report is being rolled out to a subset of sites.</li>
+</ol>
+<h2 id="how-to-track-ai-traffic-in-ga4">How to track AI traffic in GA4</h2>
+<p>On May 13, GA4 began classifying recognized chatbot referrals automatically.</p>
+<ul>
+<li><strong>Medium:</strong> ai-assistant</li>
+<li><strong>Channel Group:</strong> AI Assistant or AI Assistants, depending on the documentation or interface wording</li>
+<li><strong>Campaign:</strong> (ai-assistant)</li>
+</ul>
+<p>For recognized referrals, no custom setup is required for the native channel to appear in Default Channel Group reporting.</p>
+<h2 id="why-the-native-number-is-a-floor">Why the native number is a floor</h2>
+<p>The recognized-referrer list is not fully published. Google names ChatGPT, Gemini, DeepSeek, Copilot, and Grok as examples. Perplexity is not named in that list, although it appears in Source Group.</p>
+<p>The referrer has to survive. Native apps, in-app browsers, and copy-pasted links can remove the referrer, causing sessions to arrive as Direct.</p>
+<p>The channel also excludes Google AI Overviews and AI Mode. Those clicks remain part of organic search.</p>
+<p>Treat the native channel as a verified floor: AI assistant referrals that GA4 can positively identify.</p>
+<h2 id="build-a-custom-channel-group">Build a custom channel group</h2>
+<p>If you want to catch AI referrals that the native channel does not recognize, create a custom channel group based on source rather than relying only on medium.</p>
+<ol>
+<li>In GA4, go to Admin → Data display → Channel groups.</li>
+<li>Open your existing custom group or create a new channel group.</li>
+<li>Add a channel called AI Search.</li>
+<li>Set the condition to Source → matches regex.</li>
+<li>Use a maintained source list that covers the AI platforms you care about.</li>
+<li>Move AI Search above Referral and Organic Search.</li>
+<li>Save the group.</li>
+</ol>
+<p>Channel order matters because GA4 evaluates channel definitions in order. If Referral appears first, an AI source that matches Referral can be classified there before your AI rule is evaluated.</p>
+<p>Review your source list regularly. New AI assistants and source domains change faster than static lists.</p>
+<h2 id="the-source-group-backfill">The Source Group backfill</h2>
+<p>GA4's Source Group dimension can help standardize traffic sources, including emerging AI sources such as ChatGPT and Perplexity. Google says the dimension is populated retroactively, which makes it useful for historical analysis.</p>
+<p>That makes it useful when you need historical AI referral analysis. The native AI Assistants channel began in May and does not provide the same historical backfill.</p>
+<p>To inspect it, go to Reports → Acquisition → Traffic acquisition and add Source Group as a secondary dimension.</p>
+<h2 id="verify-before-you-report">Verify before you report</h2>
+<ol>
+<li>Open Reports → Acquisition → Traffic acquisition.</li>
+<li>Use Session source / medium as the primary dimension.</li>
+<li>Search for a known AI source such as chatgpt.com and note the session count.</li>
+<li>Switch to your custom AI Search channel and compare the totals.</li>
+</ol>
+<p>If your custom channel is much lower, inspect channel ordering and source conditions. A difference between native and custom reporting is not automatically an error. It can show how much AI referral traffic GA4's native rules do not classify in the same way.</p>
+<h2 id="add-bing-webmaster-tools-for-citation-data">Add Bing Webmaster Tools for citation data</h2>
+<p>Bing launched AI Performance in public preview on February 10. It provides citation information for Microsoft surfaces such as Copilot and Bing AI summaries, including referenced URLs and citation activity.</p>
+<p>In June, Microsoft expanded the report with Intents, Topics, Citation Share, and Compare.</p>
+<p>This is valuable because it measures a different event from Search Console impressions. Search Console can show that your URL appeared in Google's generative AI features. Bing AI Performance can show when your content was used as a source on Microsoft's surfaces.</p>
+<p>The limitation is scope. Bing's data does not tell you about citations in ChatGPT, Gemini, Claude, or Perplexity. The reports are also still subject to preview-stage changes.</p>
+<h2 id="read-your-server-logs">Read your server logs</h2>
+<p>AI crawlers may not execute JavaScript or trigger your GA4 tag. Server and CDN logs capture the request itself, so they are one of the most direct ways to see which identifiable AI crawlers are accessing your site.</p>
+<p><strong>The key question is why the crawler is visiting.</strong></p>
+<ul>
+<li>Some bots build search indexes.</li>
+<li>Some collect content for model training.</li>
+<li>Some make user-initiated requests after a person asks an AI system a question.</li>
+</ul>
+<p>That third category is particularly useful for understanding real-time AI retrieval. It is an observable retrieval signal, not proof of a citation.</p>
+<h2 id="ai-crawler-user-agents-to-watch">AI crawler user agents to watch</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Company</th>
+<th>User agent</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td>OAI-SearchBot</td>
+<td>Crawls pages for ChatGPT search results</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>ChatGPT-User</td>
+<td>User-initiated request triggered by a ChatGPT question</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>GPTBot</td>
+<td>Crawls content that may be used for model training</td>
+</tr>
+<tr>
+<td>OpenAI</td>
+<td>OAI-AdsBot</td>
+<td>Validates landing pages for ChatGPT advertising</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>PerplexityBot</td>
+<td>Crawls pages for Perplexity search results</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>Perplexity-User</td>
+<td>User-initiated request triggered by a question</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>ClaudeBot</td>
+<td>Crawls web content for model training</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Claude-SearchBot</td>
+<td>Crawls content for Claude search quality</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td>Claude-User</td>
+<td>User-initiated request triggered by a Claude question</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Important caveat:</strong> a user-initiated crawler visit shows that an AI system requested your page. It does not prove that your page was cited.</p>
+<p>To confirm a citation, you need to connect the crawler activity with the actual AI response or citation data.</p>
+<h2 id="a-starting-server-log-query">A starting server-log query</h2>
+<pre><code>grep -E &quot;OAI-SearchBot|ChatGPT-User|GPTBot|PerplexityBot|Perplexity-User|ClaudeBot|Claude-User|Claude-SearchBot&quot; access.log | awk '{print $7}' | sort | uniq -c | sort -rn | head -50
+</code></pre>
+<p>Look for changes in user-initiated crawler requests on specific URLs. Compare those patterns with referral sessions and other visibility signals.</p>
+<p>User agents can be spoofed. For consequential analysis, verify crawler identity using the provider's published verification method, such as reverse DNS or published IP ranges.</p>
+<h2 id="the-traffic-you-will-never-see-cleanly">The traffic you will never see cleanly</h2>
+<ul>
+<li><strong>Referrer-less sessions:</strong> app and in-app-browser traffic can arrive without a referrer and appear as Direct.</li>
+<li><strong>Delayed branded search:</strong> someone may discover your brand in an AI answer and search for it days later. Analytics will usually attribute that later session to the channel that generated it.</li>
+<li><strong>Zero-click answers:</strong> an AI system can answer the user without creating a website session.</li>
+<li><strong>AI Overview and AI Mode clicks:</strong> these remain inside overall organic search totals rather than a separately measurable GA4 AI channel.</li>
+</ul>
+<h2 id="about-the-35-to-70-figure">About the "35% to 70%" figure</h2>
+<p>You will see claims that 35% to 70% of AI-driven traffic arrives without a referrer. Without a traceable primary source, a precise percentage should not be presented as a measurement.</p>
+<p><strong>Instead, use signals you can defend.</strong></p>
+<ul>
+<li>Trend the gap between known AI referrals and other traffic patterns.</li>
+<li>Watch branded impressions and queries in Search Console.</li>
+<li>Add a simple "How did you hear about us?" question to lead forms when attribution matters.</li>
+</ul>
+<h2 id="a-reporting-framework-that-survives-a-client-call">A reporting framework that survives a client call</h2>
+<p>Report four metrics separately, and state what each one proves.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Source</th>
+<th>What it shows</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generative AI impressions</td>
+<td>Search Console</td>
+<td>Your URL appeared in Google's generative AI features</td>
+<td>No AI Overview or AI Mode click counts</td>
+</tr>
+<tr>
+<td>Citation count and share</td>
+<td>Bing AI Performance</td>
+<td>Citation activity on Microsoft surfaces</td>
+<td>Does not cover every AI platform</td>
+</tr>
+<tr>
+<td>AI referral sessions</td>
+<td>GA4 native or custom channel</td>
+<td>Identifiable human clicks from AI assistants</td>
+<td>A floor: referrers can be lost and Google AI features are excluded</td>
+</tr>
+<tr>
+<td>AI-attributed key events</td>
+<td>GA4 key events segmented by identifiable AI referral traffic</td>
+<td>Measurable outcomes from sessions you can attribute</td>
+<td>Cannot recover attribution lost upstream</td>
+</tr>
+</tbody>
+</table></div>
+<p>Do not turn these into one funnel by dividing one metric by another when the measurement populations are different.</p>
+<h2 id="5-mistakes-that-produce-wrong-numbers">5 mistakes that produce wrong numbers</h2>
+<ol>
+<li>Leaving the AI channel below Referral.</li>
+<li>Assuming the native GA4 AI channel covers every AI assistant.</li>
+<li>Expecting the native AI Assistants channel to automatically appear inside an existing custom channel group.</li>
+<li>Reporting Search Console AI impressions and GA4 AI referral sessions as if they measure the same event.</li>
+<li>Ignoring server logs and losing visibility into crawler activity.</li>
+</ol>
+<h2 id="faq">FAQ</h2><div class="faq">
+<h3 id="can-ga4-track-ai-traffic">Can GA4 track AI traffic?</h3>
+<p>Partially. Since May 13, GA4 automatically classifies referrals from recognized AI assistants into its AI Assistants channel. It does not provide a complete view of AI referrals, and Google AI Overviews and AI Mode are excluded from that channel.</p>
+<h3 id="does-search-console-show-ai-overview-clicks">Does Search Console show AI Overview clicks?</h3>
+<p>No. The generative AI performance report provides impressions and related dimensions such as pages, countries, devices, and dates. AI Overview and AI Mode clicks remain blended into overall Web search traffic.</p>
+<h3 id="why-does-my-chatgpt-traffic-show-as-direct">Why does my ChatGPT traffic show as Direct?</h3>
+<p>The referrer may not have survived the journey. Native apps, in-app browsers, and copied links can remove referrer information, leaving GA4 without a reliable source.</p>
+<h3 id="how-do-i-see-ai-traffic-from-before-may-2026">How do I see AI traffic from before May 2026?</h3>
+<p>Use the Source Group dimension. Google's release notes state that Source Group is populated retroactively and includes built-in grouping for sources such as ChatGPT and Perplexity.</p>
+<h3 id="is-perplexity-included-in-ga4-s-ai-assistants-channel">Is Perplexity included in GA4's AI Assistants channel?</h3>
+<p>Google's documentation names several recognized assistants but does not publish the complete list. Perplexity appears in Source Group. If Perplexity matters to your reporting, include it in your custom channel rules and verify the resulting source data.</p>
+<h3 id="do-i-need-a-paid-ai-visibility-tool">Do I need a paid AI visibility tool?</h3>
+<p>Not for the basic measurement stack. Search Console, GA4, Bing Webmaster Tools, and server logs can establish a strong baseline for impressions, identifiable referrals, Microsoft-surface citations, crawler activity, and measurable conversions. Paid tools become more useful when you need prompt-level tracking across multiple AI systems, competitive comparisons, or systematic citation and mention monitoring.</p>
+</div><h2 id="what-to-do-this-week">What to do this week</h2>
+<ol>
+<li>Fix the order of your GA4 custom AI channel so it is evaluated before Referral.</li>
+<li>Add Source Group to Traffic acquisition and establish a historical baseline.</li>
+<li>Check whether the Generative AI performance report is available in Search Console.</li>
+<li>Pull one week of server logs and identify AI crawler activity by URL.</li>
+<li>Separate crawl, citation, click, and outcome metrics in your client reporting.</li>
+</ol>
+<p>The measurement problem is not completely solved. It is becoming more measurable, but every layer still has limits.</p>
+<p>The important shift is to stop asking for one perfect AI traffic number. Build a measurement stack where every number has a defined meaning and an explicit caveat.</p>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google Search Central: AI features and your website</a></li>
+<li><a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" target="_blank" rel="noopener">Google Search Central: Generative AI performance reports</a></li>
+<li><a href="https://support.google.com/analytics/answer/13128484" target="_blank" rel="noopener">Google Analytics Help: Key events</a></li>
+<li><a href="https://support.google.com/analytics/answer/9756891" target="_blank" rel="noopener">Google Analytics Help: Default channel group</a></li>
+<li><a href="https://support.google.com/analytics/answer/13051316" target="_blank" rel="noopener">Google Analytics Help: Custom channel groups</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" target="_blank" rel="noopener">Google Search Central: Structured data</a></li>
+<li><a href="https://docs.anthropic.com/" target="_blank" rel="noopener">Anthropic documentation</a></li>
+<li><a href="https://platform.openai.com/docs/" target="_blank" rel="noopener">OpenAI documentation</a></li>
+</ul>
+        </div>
+
+        <p class="origin">This article first appeared in my LinkedIn newsletter. <a href="https://www.linkedin.com/pulse/how-track-ai-traffic-ga4-search-console-without-wrong-premaswini-czukf/" target="_blank" rel="noopener">Join the discussion on LinkedIn ↗</a></p>
+
+        <aside class="author" aria-label="About the author">
+          <img src="/premaswini-photo.jpg" alt="Kamatham Premaswini, Senior SEO and AI Search Strategist" width="96" height="96" loading="lazy">
+          <div>
+            <span class="mono">About the author</span>
+            <h2>Kamatham Premaswini</h2>
+            <p>K. Premaswini is a Senior SEO and AI Search Strategist and AEO/GEO specialist based in Hyderabad, India, with 6+ years of experience helping international brands get found in Google, AI Overviews and AI assistants like ChatGPT. She works across technical SEO, content strategy, local SEO and ecommerce SEO, and teaches through her Search Engine Optimization Academy.</p>
+            <div class="links">
+              <a class="primary" href="/#contact">Work with me</a>
+              <a href="https://www.linkedin.com/in/k-premaswini" target="_blank" rel="noopener me">LinkedIn ↗</a>
+              <a href="/blog/">More articles</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <aside class="toc toc-side" aria-label="Table of contents">
+        <div class="sticky">
+          <span class="mono">In this article</span>
+          <ol>
+            <li><a href="#ai-measurement-changed-has-your-reporting">AI measurement changed. Has your reporting?</a></li>
+            <li><a href="#what-changed-in-2026">What changed in 2026</a></li>
+            <li><a href="#stop-calling-four-different-things-ai-traffic">Stop calling four different things &quot;AI traffic&quot;</a></li>
+            <li><a href="#what-search-console-shows-now">What Search Console shows now</a></li>
+            <li><a href="#why-you-still-cannot-isolate-ai-overview-clicks">Why you still cannot isolate AI Overview clicks</a></li>
+            <li><a href="#how-to-tell-if-you-have-the-search-console-report">How to tell if you have the Search Console report</a></li>
+            <li><a href="#how-to-track-ai-traffic-in-ga4">How to track AI traffic in GA4</a></li>
+            <li><a href="#why-the-native-number-is-a-floor">Why the native number is a floor</a></li>
+            <li><a href="#build-a-custom-channel-group">Build a custom channel group</a></li>
+            <li><a href="#the-source-group-backfill">The Source Group backfill</a></li>
+            <li><a href="#verify-before-you-report">Verify before you report</a></li>
+            <li><a href="#add-bing-webmaster-tools-for-citation-data">Add Bing Webmaster Tools for citation data</a></li>
+            <li><a href="#read-your-server-logs">Read your server logs</a></li>
+            <li><a href="#ai-crawler-user-agents-to-watch">AI crawler user agents to watch</a></li>
+            <li><a href="#a-starting-server-log-query">A starting server-log query</a></li>
+            <li><a href="#the-traffic-you-will-never-see-cleanly">The traffic you will never see cleanly</a></li>
+            <li><a href="#about-the-35-to-70-figure">About the &quot;35% to 70%&quot; figure</a></li>
+            <li><a href="#a-reporting-framework-that-survives-a-client-call">A reporting framework that survives a client call</a></li>
+            <li><a href="#5-mistakes-that-produce-wrong-numbers">5 mistakes that produce wrong numbers</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#what-to-do-this-week">What to do this week</a></li>
+            <li><a href="#sources-and-further-reading">Sources and further reading</a></li>
+          </ol>
+          <div class="cta">Need help getting your brand cited in AI search?<a class="btn" href="/#contact">Work with me</a></div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="related" aria-labelledby="related-title">
+      <h2 id="related-title">Keep reading</h2>
+      <div class="rel">
+        <a href="https://premaswini.github.io/blog/businesses-in-chatgpt-profile-seo-local-search/">
+          <img src="/blog/images/businesses-in-chatgpt-profile-seo-local-search.webp" alt="Cover image for “ChatGPT Just Gave Businesses a Profile. Here&#x27;s What It Really Means for SEO, Local Search and AI Discovery” by K. Premaswini" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="mono">AI Search · 11 min read</span>
+          <h3>ChatGPT Just Gave Businesses a Profile. Here&#x27;s What It Really Means for SEO, Local Search and AI Discovery</h3>
+        </a>
+        <a href="https://premaswini.github.io/blog/schema-markup-ai-citations-ahrefs-study/">
+          <img src="/blog/images/schema-markup-ai-citations-ahrefs-study.webp" alt="Cover image for “Adding Schema Didn&#x27;t Boost AI Citations. Here&#x27;s What Ahrefs Found, and What to Do Instead” by K. Premaswini" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="mono">AI Search · 2 min read</span>
+          <h3>Adding Schema Didn&#x27;t Boost AI Citations. Here&#x27;s What Ahrefs Found, and What to Do Instead</h3>
+        </a>
+        <a href="https://premaswini.github.io/blog/does-llms-txt-work-crawler-logs/">
+          <img src="/blog/images/does-llms-txt-work-crawler-logs.webp" alt="Cover image for “I Recommended llms.txt. The Crawler Logs Changed My Mind” by K. Premaswini" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="mono">AI Search · 2 min read</span>
+          <h3>I Recommended llms.txt. The Crawler Logs Changed My Mind</h3>
+        </a>
+      </div>
+      <a class="all" href="/blog/">Browse all 42 articles in the Knowledge Hub →</a>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kamatham Premaswini · <a href="/blog/">SEO &amp; AI Search Knowledge Hub</a></span>
+    <span><a href="/">Portfolio</a> · <a href="https://www.linkedin.com/in/k-premaswini" target="_blank" rel="noopener">LinkedIn</a> · <a href="/blog/feed.xml">RSS</a></span>
+  </div>
+</footer>
+</body>
+</html>
